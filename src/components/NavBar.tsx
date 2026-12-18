@@ -326,6 +326,16 @@ function NavBar() {
                 </ul>
               </div>
             </li>
+            <li>
+              <NavLink
+                to="/contact"
+                className={({ isActive }) =>
+                  `block py-2 px-3 rounded font-medium md:p-0 hover:bg-neutral-tertiary md:hover:bg-transparent md:hover:text-[#7d02a0] ${isActive ? "text-[#7d02a0]" : "text-heading"}`
+                }
+              >
+                Contact
+              </NavLink>
+            </li>
           </ul>
         </div>
       </div>

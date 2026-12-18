@@ -19,6 +19,7 @@ import EcoCityGuide from "./pages/projects/EcoCityGuide";
 import HackathonIA from "./pages/projects/HackathonIA";
 import SitemapNuxtStrapi from "./pages/projects/SitemapNuxtStrapi";
 import MigrationVuetify from "./pages/projects/MigrationVuetify";
+import Contact from "./pages/Contact";
 
 export const router = createBrowserRouter(
   [
@@ -101,6 +102,10 @@ export const router = createBrowserRouter(
         {
           path: "/projets/migration-vuetify",
           element: <MigrationVuetify />,
+        },
+        {
+          path: "/contact",
+          element: <Contact />,
         },
       ],
     },

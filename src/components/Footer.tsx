@@ -2,8 +2,11 @@ import toast from "react-hot-toast";
 import { FaGithub } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
 import { IoMdMail } from "react-icons/io";
-
-const EMAIL = "paulinewebdeveloper@gmail.com";
+import {
+  CONTACT_EMAIL as EMAIL,
+  GITHUB_URL,
+  LINKEDIN_URL,
+} from "../constants/contactLinks";
 
 export default function Footer() {
   const copyEmail = async () => {
@@ -21,7 +24,7 @@ export default function Footer() {
       <p className="footerName">© 2026 Pauline Havez</p>
       <p className="footerContact">
         <a
-          href="https://github.com/PaulineHavez"
+          href={GITHUB_URL}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub"
@@ -30,7 +33,7 @@ export default function Footer() {
           <FaGithub size={22} />
         </a>
         <a
-          href="https://www.linkedin.com/in/pauline-havez-b5943724b/"
+          href={LINKEDIN_URL}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn"

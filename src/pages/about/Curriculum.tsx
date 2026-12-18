@@ -1,122 +1,123 @@
 import React from "react";
 
-const ANNEE_MIN = 2014;
-const ANNEE_MAX = 2027;
-const NB_ANNEES = ANNEE_MAX - ANNEE_MIN + 1;
+const FIRST_YEAR = 2014;
+const LAST_YEAR = 2027;
+const YEAR_COUNT = LAST_YEAR - FIRST_YEAR + 1;
 
-type Evenement = {
-  annee: number;
-  couloir: 1 | 2 | 3;
-  titre: string;
-  texte: string;
+type TimelineEvent = {
+  startYear: number;
+  lane: 1 | 2 | 3;
+  title: string;
+  description: string;
   label: string;
-  fin?: number;
+  endYear?: number;
 };
 
-const EVENEMENTS: Evenement[] = [
+const EVENTS: TimelineEvent[] = [
   {
-    annee: 2014,
-    couloir: 3,
-    titre: "Licence de droit",
-    texte: "Université Grenoble Alpes",
+    startYear: 2014,
+    lane: 3,
+    title: "Licence de droit",
+    description: "Université Grenoble Alpes",
     label: "2014-2017",
   },
   {
-    annee: 2017,
-    couloir: 2,
-    titre: "Licence en économie",
-    texte: "Université Grenoble Alpes",
+    startYear: 2017,
+    lane: 2,
+    title: "Licence en économie",
+    description: "Université Grenoble Alpes",
     label: "2017-2018",
   },
   {
-    annee: 2017,
-    couloir: 1,
-    titre: "Assistante clerc de notaire",
-    texte: "Office Notarial d'Eybens",
+    startYear: 2017,
+    lane: 1,
+    title: "Assistante clerc de notaire",
+    description: "Office Notarial d'Eybens",
     label: "2017-2018",
   },
   {
-    annee: 2018,
-    couloir: 3,
-    titre: "Master 1 Droit de la propriété intellectuelle et du numérique",
-    texte: "Université Paris Saclay",
+    startYear: 2018,
+    lane: 3,
+    title: "Master 1 Droit de la propriété intellectuelle et du numérique",
+    description: "Université Paris Saclay",
     label: "2018-2019",
   },
   {
-    annee: 2019,
-    couloir: 2,
-    titre: "Master 2 Philosophie du droit",
-    texte: "Université Paris Assas",
+    startYear: 2019,
+    lane: 2,
+    title: "Master 2 Philosophie du droit",
+    description: "Université Paris Assas",
     label: "2019-2020",
   },
   {
-    annee: 2019,
-    couloir: 1,
-    titre: "Libraire",
-    texte: "Boulinier Paris",
+    startYear: 2019,
+    lane: 1,
+    title: "Libraire",
+    description: "Boulinier Paris",
     label: "2019-2022",
   },
   {
-    annee: 2023,
-    couloir: 1,
-    titre: "Apprentie développeuse",
-    texte: "Université Paris Assas",
+    startYear: 2023,
+    lane: 1,
+    title: "Apprentie développeuse",
+    description: "Université Paris Assas",
     label: "2023-2024",
   },
   {
-    annee: 2023,
-    couloir: 2,
-    titre: "Développeur concepteur d'applications",
-    texte: "Wild Code School",
+    startYear: 2023,
+    lane: 2,
+    title: "Développeur concepteur d'applications",
+    description: "Wild Code School",
     label: "2023-2024",
   },
   {
-    annee: 2025,
-    couloir: 2,
-    titre: "Expert en Ingénierie logicielle",
-    texte: "Iscod",
+    startYear: 2025,
+    lane: 2,
+    title: "Expert en Ingénierie logicielle",
+    description: "Iscod",
     label: "2025-2027",
   },
   {
-    annee: 2025,
-    couloir: 1,
-    titre: "Apprentie développeuse",
-    texte: "Fifteen",
+    startYear: 2025,
+    lane: 1,
+    title: "Apprentie développeuse",
+    description: "Fifteen",
     label: "2025-2027",
   },
 ];
 
-const GRADUATIONS = [
-  2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026,
-  2027,
-];
+const YEAR_TICKS = Array.from(
+  { length: YEAR_COUNT },
+  (_unusedValue, offset) => LAST_YEAR - offset,
+);
 
-const colonne = (annee: number): number => annee - ANNEE_MIN + 1;
+// Reverse chronological order: the most recent year is in the first column.
+const getColumn = (year: number): number => LAST_YEAR - year + 1;
 
-const anneeFin = (e: Evenement): number => {
-  if (e.fin) return e.fin;
-  const m = e.label.match(/\d{4}\s*[-–]\s*(\d{4})/);
-  return m ? Number(m[1]) : e.annee;
+const getEndYear = (event: TimelineEvent): number => {
+  if (event.endYear) return event.endYear;
+  const labelMatch = event.label.match(/\d{4}\s*[-–]\s*(\d{4})/);
+  return labelMatch ? Number(labelMatch[1]) : event.startYear;
 };
 
-function CarteEvenement(e: Evenement) {
-  const fin = Math.min(anneeFin(e), ANNEE_MAX);
-  const duree = fin - e.annee + 1;
+function EventCard(event: TimelineEvent) {
+  const endYear = Math.min(getEndYear(event), LAST_YEAR);
+  const duration = endYear - event.startYear + 1;
 
-  const styleCarte: React.CSSProperties = {
-    gridColumn: `${colonne(e.annee)} / span ${duree}`,
+  const cardStyle: React.CSSProperties = {
+    gridColumn: `${getColumn(endYear)} / span ${duration}`,
   };
-  const styleTige: React.CSSProperties = {
-    gridColumn: `${colonne(e.annee)} / span 1`,
+  const stemStyle: React.CSSProperties = {
+    gridColumn: `${getColumn(event.startYear)} / span 1`,
   };
 
   return (
-    <article className={`evenement couloir-${e.couloir}`}>
-      <div className="tige" style={styleTige} />
-      <div className="carte" style={styleCarte}>
-        <span className="annee-carte">{e.label}</span>
-        <h2>{e.titre}</h2>
-        <p>{e.texte}</p>
+    <article className={`event lane-${event.lane}`}>
+      <div className="stem" style={stemStyle} />
+      <div className="card" style={cardStyle}>
+        <span className="card-year">{event.label}</span>
+        <h2>{event.title}</h2>
+        <p>{event.description}</p>
       </div>
     </article>
   );
@@ -124,7 +125,7 @@ function CarteEvenement(e: Evenement) {
 
 export default function Curriculum() {
   return (
-    <div className="frise-page">
+    <div className="timeline-page">
       <style>{styles}</style>
 
       <header>
@@ -135,18 +136,25 @@ export default function Curriculum() {
         </p>
       </header>
 
-      <div className="defilement">
+      <div className="scroller">
         <section
-          className="frise"
-          style={{ "--nb-annees": NB_ANNEES } as React.CSSProperties}
+          className="timeline"
+          style={{ "--year-count": YEAR_COUNT } as React.CSSProperties}
         >
-          {EVENEMENTS.map((e, i) => (
-            <CarteEvenement key={i} {...e} />
+          {EVENTS.map((event) => (
+            <EventCard
+              key={`${event.startYear}-${event.lane}-${event.title}`}
+              {...event}
+            />
           ))}
 
-          {GRADUATIONS.map((a) => (
-            <span key={a} className="annee" style={{ gridColumn: colonne(a) }}>
-              {a}
+          {YEAR_TICKS.map((year) => (
+            <span
+              key={year}
+              className="year"
+              style={{ gridColumn: getColumn(year) }}
+            >
+              {year}
             </span>
           ))}
         </section>
@@ -158,40 +166,35 @@ export default function Curriculum() {
 const styles = `
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap');
 
-.frise-page {
-  --fond: #EDF1F5;
-  --sourdine: #5B6B7A;
+.timeline-page {
+  --background: #EDF1F5;
+  --muted: #5B6B7A;
   --accent: #2447F5;
-  --ambre: #E8A13D;
-  --carte: #FFFFFF;
-  --largeur-annee: 86px;
+  --amber: #E8A13D;
+  --card-background: #FFFFFF;
+  --year-width: 86px;
 }
 
-.frise-page *, .frise-page *::before, .frise-page *::after { box-sizing: border-box; }
-.frise-page h1, .frise-page h2, .frise-page p { margin: 0; }
+.timeline-page *, .timeline-page *::before, .timeline-page *::after { box-sizing: border-box; }
+.timeline-page h1, .timeline-page h2, .timeline-page p { margin: 0; }
 
-.frise-page header { text-align: center; margin-bottom: 3rem; padding: 0 1.5rem; }
-.frise-page .surtitre {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 0.8rem; letter-spacing: 0.18em;
-  text-transform: uppercase; color: var(--accent);
-}
-.frise-page header h1 {
+.timeline-page header { text-align: center; margin-bottom: 3rem; padding: 0 1.5rem; }
+.timeline-page header h1 {
   font-family: "Space Grotesk", sans-serif;
   font-size: clamp(1.8rem, 4vw, 2.8rem);
   margin-top: 0.4rem;
 }
-.frise-page header p { color: var(--sourdine); margin-top: 0.5rem; }
+.timeline-page header p { color: var(--muted); margin-top: 0.5rem; }
 
-.defilement {
+.timeline-page .scroller {
   overflow-x: auto;
   padding: 0 2rem 1.5rem;
   scrollbar-color: var(--accent) transparent;
 }
 
-.frise {
+.timeline-page .timeline {
   display: grid;
-  grid-template-columns: repeat(var(--nb-annees), var(--largeur-annee));
+  grid-template-columns: repeat(var(--year-count), var(--year-width));
   grid-template-rows: auto auto auto 56px;
   width: max-content;
   position: relative;
@@ -199,32 +202,34 @@ const styles = `
   padding-left: 14px;
 }
 
-.frise::before {
+/* Time axis: the past (amber) is on the right, the present on the left. */
+.timeline-page .timeline::before {
   content: "";
   grid-row: 4;
   grid-column: 1 / -1;
   align-self: start;
   height: 3px;
-  background: linear-gradient(90deg, var(--ambre), var(--accent) 8%, var(--accent));
+  background: linear-gradient(270deg, var(--amber), var(--accent) 8%, var(--accent));
   border-radius: 3px;
 }
 
-.frise::after {
+/* Arrow pointing left, towards the most recent years. */
+.timeline-page .timeline::after {
   content: "";
   grid-row: 4;
-  grid-column: -1;
+  grid-column: 1;
   align-self: start;
-  justify-self: end;
+  justify-self: start;
   width: 0; height: 0;
   border-top: 8px solid transparent;
   border-bottom: 8px solid transparent;
-  border-left: 14px solid var(--accent);
-  transform: translate(13px, calc(-50% + 1.5px));
+  border-right: 14px solid var(--accent);
+  transform: translate(-13px, calc(-50% + 1.5px));
 }
 
-.evenement { display: contents; }
+.timeline-page .event { display: contents; }
 
-.tige {
+.timeline-page .stem {
   justify-self: center;
   width: 3px;
   background: var(--accent);
@@ -233,7 +238,7 @@ const styles = `
   position: relative;
 }
 
-.tige::after {
+.timeline-page .stem::after {
   content: "";
   position: absolute;
   bottom: 0; left: 50%;
@@ -241,14 +246,14 @@ const styles = `
   width: 14px; height: 14px;
   border-radius: 50%;
   background: var(--accent);
-  border: 3px solid var(--fond);
+  border: 3px solid var(--background);
   box-sizing: content-box;
 }
 
-.carte {
+.timeline-page .card {
   align-self: end;
   z-index: 1;
-  background: var(--carte);
+  background: var(--card-background);
   border-radius: 12px;
   padding: 0.85rem 1rem;
   margin: 0.5rem 0.35rem;
@@ -256,38 +261,38 @@ const styles = `
   border: 1px solid rgba(22, 35, 47, 0.06);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.carte:hover {
+.timeline-page .card:hover {
   transform: translateY(-3px);
   box-shadow: 0 8px 20px rgba(36, 71, 245, 0.18);
 }
-.carte h2 { font-family: "Space Grotesk", sans-serif; font-size: 0.95rem; font-weight: 700; }
-.carte p { font-size: 0.8rem; color: var(--sourdine); margin-top: 0.2rem; }
-.annee-carte { font-family: "IBM Plex Mono", monospace; font-size: 0.7rem; color: var(--accent); }
+.timeline-page .card h2 { font-family: "Space Grotesk", sans-serif; font-size: 0.95rem; font-weight: 700; }
+.timeline-page .card p { font-size: 0.8rem; color: var(--muted); margin-top: 0.2rem; }
+.timeline-page .card-year { font-family: "IBM Plex Mono", monospace; font-size: 0.7rem; color: var(--accent); }
 
-.couloir-1 .carte { grid-row: 3; }  .couloir-1 .tige { grid-row: 3 / 4; }
-.couloir-2 .carte { grid-row: 2; }  .couloir-2 .tige { grid-row: 2 / 4; }
-.couloir-3 .carte { grid-row: 1; }  .couloir-3 .tige { grid-row: 1 / 4; }
+.timeline-page .lane-1 .card { grid-row: 3; }  .timeline-page .lane-1 .stem { grid-row: 3 / 4; }
+.timeline-page .lane-2 .card { grid-row: 2; }  .timeline-page .lane-2 .stem { grid-row: 2 / 4; }
+.timeline-page .lane-3 .card { grid-row: 1; }  .timeline-page .lane-3 .stem { grid-row: 1 / 4; }
 
-.annee {
+.timeline-page .year {
   grid-row: 4;
   justify-self: center;
   align-self: end;
   font-family: "IBM Plex Mono", monospace;
   font-size: 0.75rem;
-  color: var(--sourdine);
+  color: var(--muted);
   position: relative;
   padding-bottom: 0.2rem;
 }
-.annee::before {
+.timeline-page .year::before {
   content: "";
   position: absolute;
   top: -34px; left: 50%;
   width: 1px; height: 10px;
-  background: var(--sourdine);
+  background: var(--muted);
   opacity: 0.5;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .carte { transition: none; }
+  .timeline-page .card { transition: none; }
 }
 `;
