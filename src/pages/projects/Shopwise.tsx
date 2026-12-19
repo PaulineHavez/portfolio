@@ -26,37 +26,22 @@ export default function Shopwise() {
         Expert en Ingénierie Logicielle, et notamment :
       </p>
       <p className="text-body leading-relaxed">
-        -{" "}
-        <strong>
-          « Développer les fonctionnalités du logiciel en modélisant un domaine
-          métier, et en intégrant des composants externes afin d'améliorer la
-          qualité du code et faciliter les développements futurs »
-        </strong>
+        - <strong>Développer les fonctionnalités</strong> en modélisant le
+        domaine métier et en s'appuyant sur des composants externes, pour un
+        code de qualité et facile à faire évoluer.
       </p>
       <p className="text-body leading-relaxed">
-        -{" "}
-        <strong>
-          « Assurer le suivi des demandes utilisateurs en exploitant des outils
-          de suivi permettant de recenser les anomalies afin de procéder aux
-          mesures correctives, évolutives et adaptatives de l'application »
-        </strong>
+        - <strong>Suivre les demandes et les anomalies</strong> à l'aide
+        d'outils de suivi, afin de corriger et de faire évoluer l'application.
       </p>
       <p className="text-body leading-relaxed">
-        -{" "}
-        <strong>
-          « Automatiser la construction de la solution logicielle en configurant
-          les chaînes de build et l'exécution des tests unitaires, fonctionnels
-          et d'intégration afin de préparer le déploiement continu du logiciel »
-        </strong>
+        - <strong>Automatiser le build et les tests</strong> (unitaires,
+        fonctionnels et d'intégration) pour préparer le déploiement continu.
       </p>
       <p className="text-body leading-relaxed">
-        -{" "}
-        <strong>
-          « Industrialiser le développement du logiciel à l'aide d'outils
-          d'automatisation et le documenter en décrivant le processus de
-          déploiement de manière à faire évoluer les logiciels développés et
-          minimiser les erreurs de manipulation par les tiers »
-        </strong>
+        - <strong>Industrialiser et documenter le déploiement</strong> grâce à
+        des outils d'automatisation, pour faciliter les évolutions et limiter
+        les erreurs de manipulation.
       </p>
       <p className="text-body leading-relaxed">
         Le contexte imposait plusieurs contraintes techniques : l'utilisation d'
@@ -186,28 +171,10 @@ export default function Shopwise() {
       <p className="text-body leading-relaxed">
         -{" "}
         <NavLink
-          to="/competences/etude-d-une-documentation"
-          className="text-primary underline hover:no-underline"
-        >
-          Étude d'une documentation
-        </NavLink>
-      </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
           to="/competences/raisonnement-logique"
           className="text-primary underline hover:no-underline"
         >
           Raisonnement logique
-        </NavLink>
-      </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
-          to="/competences/capacite-remise-en-question"
-          className="text-primary underline hover:no-underline"
-        >
-          Capacité de remise en question
         </NavLink>
       </p>
     </article>
