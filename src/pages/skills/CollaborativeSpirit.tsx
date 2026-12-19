@@ -25,7 +25,7 @@ export default function CollaborativeSpirit() {
           travaillons fondamentalement ensemble
         </strong>{" "}
         : les travaux des uns sont systématiquement revus par les autres via les
-        reviews de pull requests, et nous pratiquons parfois le pair coding.
+        revues de code des pull requests, et nous pratiquons parfois le pair coding.
         Discuter des problèmes rencontrés et des solutions possibles fait partie
         intégrante du quotidien. Cette compétence est d'ailleurs étroitement
         liée à la <strong>capacité de remise en question</strong> : collaborer
@@ -101,7 +101,7 @@ export default function CollaborativeSpirit() {
         <strong>
           je continue de mobiliser cette compétence quotidiennement
         </strong>{" "}
-        : je soumets mon travail aux reviews de mes collègues, je participe aux
+        : je soumets mon travail aux revues de code de mes collègues, je participe aux
         échanges sur les solutions techniques et je m'appuie sur les retours de
         l'équipe pour améliorer mes contributions — comme le montre par exemple
         ma réalisation sur la gestion multilingue avec Strapi.
@@ -122,7 +122,7 @@ export default function CollaborativeSpirit() {
         <strong>Place dans mon profil.</strong> Cette compétence occupe une
         <strong> place prioritaire</strong> dans mon métier de développeuse : le
         développement informatique en entreprise est par nature un travail
-        collectif, rythmé par les reviews, le pair coding et les échanges
+        collectif, rythmé par les revues de code, le pair coding et les échanges
         techniques. Un développeur qui ne collabore pas prive son équipe — et se
         prive lui-même — de la richesse des regards croisés.
       </p>
@@ -148,7 +148,7 @@ export default function CollaborativeSpirit() {
       </h2>
       <p className="text-body leading-relaxed">
         Je considère cette compétence comme <strong>maîtrisée</strong> et je
-        n'ai pas de besoin de formation spécifique la concernant. Mon objectif à
+        n'ai pas besoin de formation spécifique la concernant. Mon objectif à
         moyen terme est de continuer à la faire vivre dans un contexte
         professionnel exigeant : à mesure que je gagnerai en expérience,{" "}
         <strong>

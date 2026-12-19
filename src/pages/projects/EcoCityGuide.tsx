@@ -20,7 +20,7 @@ export default function EcoCityGuide() {
         bout en bout : définition des fonctionnalités attendues pour le MVP (
         <em>Minimum Viable Product</em>), choix des stacks techniques,
         développement, tests et déploiement. Ce travail a été réalisé en équipe,
-        parfois en <em>peer coding</em>, parfois en mettant en commun nos
+        parfois en <em>pair coding</em>, parfois en mettant en commun nos
         travaux respectifs.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
@@ -57,10 +57,10 @@ export default function EcoCityGuide() {
       <p className="text-body leading-relaxed">
         <strong>Les acteurs et les interactions :</strong> l'équipe était
         composée de quatre développeurs en formation. Les interactions étaient
-        constantes : sessions de <em>peer coding</em>, mises en commun
+        constantes : sessions de <em>pair coding</em>, mises en commun
         régulières du travail de chacun, et revues de code mutuelles. Nous avons
-        notamment suivi la méthodologie Scrum avec des dailys quotidien, créé
-        user stories et des tickets associés dans Jira.{" "}
+        notamment suivi la méthodologie Scrum avec des dailys, et créé des user
+        stories ainsi que les tickets associés dans Jira.
       </p>
       <p className="text-body leading-relaxed">
         <strong>Les résultats :</strong> ce projet a duré plusieurs mois et nous
@@ -90,7 +90,7 @@ export default function EcoCityGuide() {
         Mon regard critique
       </h2>
       <p className="text-body leading-relaxed">
-        Depuis, mon expérience en temps que développeuse s'est accrue et j'ai
+        Depuis, mon expérience en tant que développeuse s'est accrue et j'ai
         beaucoup appris. Il est toujours agréable de constater que des notions
         qui ont pu paraître compliquées à l'époque se révèlent finalement très
         claires aujourd'hui.

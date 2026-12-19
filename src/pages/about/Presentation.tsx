@@ -7,15 +7,15 @@ export default function Presentation() {
       </h1>
       <p className="text-body leading-relaxed">
         Issue d'un cursus universitaire orienté sciences humaines (droit,
-        économie et philosophie), comprendre la société qui m'entoure et
-        l'impacter positivement est quelque chose qui m'a toujours tenu à cœur.
+        économie et philosophie), j'ai toujours eu à cœur de comprendre la
+        société qui m'entoure et de l'impacter positivement.
       </p>
       <p className="text-body leading-relaxed">
         En effet, <strong>l'engagement</strong> pour les causes qui m'importent
         a toujours guidé mes choix professionnels et personnels. C'est ainsi que
         j'ai donné des cours de français à des migrants, ou bien encore que je
         suis aujourd'hui apprentie développeuse au sein d'une entreprise dont
-        l'activité est de proposer des services vélos à des collectivités
+        l'activité est de proposer des services de vélos à des collectivités
         territoriales.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">Mes valeurs</h2>

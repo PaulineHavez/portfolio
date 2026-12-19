@@ -23,7 +23,7 @@ export default function MaintenanceEvolution() {
       </p>
       <p className="text-body leading-relaxed">
         Un <strong>processus de migration de librairie</strong> typique comprend
-        : l'étude des changements entre versions (*breaking changes*),
+        : l'étude des changements entre versions (<em>breaking changes</em>),
         l'inventaire de ce qui est impacté dans le code, la migration méthodique
         élément par élément, et la vérification systématique que rien n'a été
         oublié ni cassé.
@@ -106,6 +106,7 @@ export default function MaintenanceEvolution() {
         pense spontanément à{" "}
         <strong>
           concevoir des solutions maintenables dans le temps et facilement
+          évolutives
         </strong>
         . La maintenabilité cesse progressivement d'être une vérification a
         posteriori pour devenir un critère présent dès la conception.

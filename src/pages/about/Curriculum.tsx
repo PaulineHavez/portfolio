@@ -72,7 +72,7 @@ const EVENTS: TimelineEvent[] = [
     startYear: 2017,
     lane: 1,
     title: "Assistante clerc de notaire",
-    description: "Office Notarial d'Eybens",
+    description: "Office notarial d'Eybens",
     label: "2017-2018",
     details: [
       "Relation avec les clients et les tiers intéressés.",
@@ -90,7 +90,7 @@ const EVENTS: TimelineEvent[] = [
     startYear: 2018,
     lane: 3,
     title: "Master 1 Droit de la propriété intellectuelle et du numérique",
-    description: "Université Paris Saclay",
+    description: "Université Paris-Saclay",
     label: "2018-2019",
     details: [
       "Étude, entre autres, du droit d'auteur, du droit des brevets et du droit des contrats.",
@@ -98,7 +98,7 @@ const EVENTS: TimelineEvent[] = [
     ],
     links: [
       {
-        label: "Master 1 à l'Université Paris Saclay",
+        label: "Master 1 à l'Université Paris-Saclay",
         url: "https://www.universite-paris-saclay.fr/formation/master/droit-de-la-propriete-intellectuelle-du-numerique-et-de-lespace-0/m1-droit-de-la-propriete-intellectuelle-et-du-numerique-et-de-lespace-site-sceaux",
       },
       {
@@ -178,7 +178,7 @@ const EVENTS: TimelineEvent[] = [
   {
     startYear: 2025,
     lane: 2,
-    title: "Expert en Ingénierie logicielle",
+    title: "Expert en ingénierie logicielle",
     description: "Iscod",
     label: "2025-2027",
     details: [

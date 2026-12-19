@@ -78,8 +78,8 @@ export default function DocumentationStudy() {
         <strong>migré plusieurs composants de l'application</strong> de manière
         fiable. J'ai ainsi apporté ma pierre à l'édifice du projet de migration
         d'une librairie d'une application. Ce type de projet demande
-        d'entretenir une motivation régulière car il s'étale généralement dans
-        un temps long.
+        d'entretenir une motivation régulière car il s'étale généralement sur
+        une longue période.
       </p>
       <h3 className="text-xl font-semibold text-heading mt-6">
         Étudier la documentation de Vue pour comprendre le framework
@@ -94,13 +94,13 @@ export default function DocumentationStudy() {
         développeurs, j'ai appris à trouver mes réponses à la source.
       </p>
       <h3 className="text-xl font-semibold text-heading mt-6">
-        Étudier les articles de Google sur le SEO pour construire une sitemap
+        Étudier les articles de Google sur le SEO pour construire un sitemap
       </h3>
       <p className="text-body leading-relaxed">
-        Enfin, pour construire la <strong>sitemap</strong> d'un site (voir ma
+        Enfin, pour construire le <strong>sitemap</strong> d'un site (voir ma
         réalisation sur la conception de solution), j'ai étudié les{" "}
         <strong>articles et la documentation de Google sur le SEO</strong> :
-        comprendre ce qu'attend un moteur de recherche d'une sitemap, ses
+        comprendre ce qu'attend un moteur de recherche d'un sitemap, ses
         formats, ses règles et ses bonnes pratiques. Cette étude illustre une
         autre facette de la compétence : la documentation à étudier n'est pas
         toujours celle d'un framework — il faut parfois aller chercher

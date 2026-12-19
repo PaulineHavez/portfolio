@@ -6,7 +6,7 @@ export default function NeedAnalysis() {
       <h1 className="text-3xl font-bold text-heading">Analyse du besoin</h1>
       <h2 className="text-2xl font-semibold text-heading mt-8">Ma définition</h2>
       <p className="text-body leading-relaxed">L'<strong>analyse du besoin</strong>, c'est la capacité à comprendre un <strong>besoin métier</strong> et à en dégager les <strong>enjeux techniques</strong> nécessaires à sa réalisation. En développement informatique, cela consiste à traduire une demande fonctionnelle — souvent exprimée en langage courant par un client, un chef de produit ou un utilisateur — en une compréhension précise de ce qu'il faudra concevoir techniquement.</p>
-      <p className="text-body leading-relaxed">Prenons un exemple simple en développement web : *« un utilisateur doit pouvoir ajouter un article dans son panier »*. Derrière cette phrase d'apparence anodine se cachent plusieurs enjeux techniques : il faut <strong>récupérer l'article</strong> (donc pouvoir l'identifier de manière unique), puis <strong>l'ajouter à un panier d'achat associé à un utilisateur</strong> (donc gérer la notion de session ou de compte, la persistance du panier, la relation entre l'utilisateur, le panier et les articles). Analyser le besoin, c'est faire émerger toutes ces implications <strong>avant</strong> d'écrire la première ligne de code, afin de concevoir une solution juste, complète et réalisable.</p>
+      <p className="text-body leading-relaxed">Prenons un exemple simple en développement web : <em>« un utilisateur doit pouvoir ajouter un article dans son panier »</em>. Derrière cette phrase d'apparence anodine se cachent plusieurs enjeux techniques : il faut <strong>récupérer l'article</strong> (donc pouvoir l'identifier de manière unique), puis <strong>l'ajouter à un panier d'achat associé à un utilisateur</strong> (donc gérer la notion de session ou de compte, la persistance du panier, la relation entre l'utilisateur, le panier et les articles). Analyser le besoin, c'est faire émerger toutes ces implications <strong>avant</strong> d'écrire la première ligne de code, afin de concevoir une solution juste, complète et réalisable.</p>
       <p className="text-body leading-relaxed">Cette compétence est d'autant plus cruciale aujourd'hui que les projets logiciels évoluent sous des <strong>contraintes fortes</strong> : maîtrise des <strong>coûts</strong>, intégration de l'<strong>intelligence artificielle</strong>, exigences de <strong>gouvernance</strong> et de conformité. Comme le montre{" "}
         <a
           href="https://www.techtarget.com/searcherp/feature/How-enterprise-software-planning-is-taking-shape-for-2026"
@@ -18,8 +18,8 @@ export default function NeedAnalysis() {
         </a>
         , les organisations arbitrent de plus en plus finement leurs investissements logiciels : une analyse du besoin rigoureuse en amont est ce qui permet d'éviter les développements inutiles, les dérives budgétaires et les solutions inadaptées.</p>
       <h2 className="text-2xl font-semibold text-heading mt-8">Mes éléments de preuve</h2>
-      <h3 className="text-xl font-semibold text-heading mt-6">ShopWise : traduire une liste de fonctionnalités en enjeux techniques</h3>
-      <p className="text-body leading-relaxed">Dans le cadre de mon <strong>Master</strong>, j'ai travaillé sur <strong>ShopWise</strong>, une étude de cas comportant différents besoins métier exprimés sous forme de fonctionnalités, telles que : *« un client doit pouvoir se connecter et vérifier ses informations personnelles »*.</p>
+      <h3 className="text-xl font-semibold text-heading mt-6">Shopwise : traduire une liste de fonctionnalités en enjeux techniques</h3>
+      <p className="text-body leading-relaxed">Dans le cadre de mon <strong>Master</strong>, j'ai travaillé sur <strong>Shopwise</strong>, une étude de cas comportant différents besoins métier exprimés sous forme de fonctionnalités, telles que : <em>« un client doit pouvoir se connecter et vérifier ses informations personnelles »</em>.</p>
       <p className="text-body leading-relaxed">À partir de cette <strong>liste de fonctionnalités</strong>, mon travail a consisté à <strong>identifier les attentes et les contraintes techniques</strong> nécessaires à leur implémentation. Pour la fonctionnalité citée, mon analyse a fait ressortir plusieurs exigences techniques :</p>
       <p className="text-body leading-relaxed">- le client doit être <strong>enregistré en base de données</strong> avec ses informations personnelles et un <strong>mot de passe</strong> (ce qui soulève des questions de modélisation des données et de sécurisation du mot de passe) ;</p>
       <p className="text-body leading-relaxed">- il doit pouvoir <strong>se connecter via une interface</strong> (ce qui implique un mécanisme d'authentification) ;</p>
@@ -69,7 +69,7 @@ export default function NeedAnalysis() {
           to="/projets/shopwise"
           className="text-primary underline hover:no-underline"
         >
-          Shopwise — étude de cas ShopWise
+          Shopwise — étude de cas Shopwise
         </NavLink>
       </p>
       <p className="text-body leading-relaxed">

@@ -26,7 +26,7 @@ export default function SitemapNuxtStrapi() {
       <p className="text-body leading-relaxed">
         Il s'agit de l'application <strong>Customer</strong> : le site web sur
         lequel les utilisateurs des services de vélos proposés par Fifteen
-        peuvent se connecter pour voir leurs profiles et contrats de location.
+        peuvent se connecter pour voir leur profil et leurs contrats de location.
       </p>
       <p className="text-body leading-relaxed">
         Un sitemap est un fichier (généralement au format XML) qui recense les
@@ -83,7 +83,7 @@ export default function SitemapNuxtStrapi() {
         si d'autres pages sont ajoutées plus tard.
       </p>
       <p className="text-body leading-relaxed">
-        - <strong>Développement et review</strong> : après discussion, j'ai mis
+        - <strong>Développement et revue de code</strong> : après discussion, j'ai mis
         en place la solution retenue, puis je l'ai soumise en revue de code.
       </p>
       <p className="text-body leading-relaxed">
@@ -92,7 +92,7 @@ export default function SitemapNuxtStrapi() {
         le choix de la solution, et en aval lors de la revue de code.
       </p>
       <p className="text-body leading-relaxed">
-        <strong>Les résultats :</strong> la review a été rapide, et le
+        <strong>Les résultats :</strong> la revue de code a été rapide, et le
         développeur qui l'a effectuée a trouvé que la solution était très bien
         conçue. Pour l'entreprise, le site dispose désormais d'un sitemap fiable
         qui améliore son référencement ; pour moi, c'est la validation d'une

@@ -73,7 +73,7 @@ export default function HackathonIA() {
         GitHub, comment utiliser l'IA pour coder rapidement, et comment envoyer
         du code depuis son environnement local vers le repository dédié. Cette
         dimension pédagogique a été essentielle pour que toute l'équipe puisse
-        réellement contribuer au projet.J'ai bien sûr aussi participé au débat
+        réellement contribuer au projet. J'ai bien sûr aussi participé au débat
         et au développement du produit, notamment côté back-end.
       </p>
       <p className="text-body leading-relaxed">
@@ -99,8 +99,8 @@ export default function HackathonIA() {
       <p className="text-body leading-relaxed">
         Ce hackathon fut une belle aventure dans laquelle nous nous sommes tous
         enrichis, notamment du fait de la diversité de nos profils. J'ai
-        particulièrement aimer le challenge de création d'une application de
-        toutes pièces et d'adopter, avant même la vision technique, une{" "}
+        particulièrement aimé le challenge de créer une application de toutes
+        pièces et d'adopter, avant même la vision technique, une{" "}
         <strong>vision produit</strong> : penser le besoin des utilisateurs et
         concevoir un outil pertinent et intuitif.
       </p>

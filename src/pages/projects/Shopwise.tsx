@@ -23,7 +23,7 @@ export default function Shopwise() {
       <p className="text-body leading-relaxed">
         L'enjeu de cette étude était de mettre en œuvre les notions étudiées en
         cours afin de démontrer l'acquisition de plusieurs compétences du titre
-        Expert en Ingénierie Logicielle, et notamment :
+        Expert en ingénierie logicielle, et notamment :
       </p>
       <p className="text-body leading-relaxed">
         - <strong>Développer les fonctionnalités</strong> en modélisant le
@@ -73,7 +73,7 @@ export default function Shopwise() {
         conception de la base de données, puis par le choix de l'infrastructure.
         Je suis initialement partie sur une architecture en{" "}
         <strong>microservices</strong>. Cependant, en échangeant avec des amis
-        développeurs, je me suis rendue compte que cette architecture n'était pas
+        développeurs, je me suis rendu compte que cette architecture n'était pas
         adaptée à la taille et aux besoins du projet. Je me suis donc réorientée
         vers une architecture plus simple et plus pertinente : un back-end et un
         front-end distincts.
@@ -107,7 +107,7 @@ export default function Shopwise() {
       <p className="text-body leading-relaxed">
         Dans un futur immédiat, la validation du projet est très encourageante :
         elle confirme que je commence à maîtriser les compétences demandées par
-        le titre Expert en Ingénierie Logicielle. Avec du recul, ce projet
+        le titre Expert en ingénierie logicielle. Avec du recul, ce projet
         constitue également une base réutilisable, tant sur le plan technique
         (stack Angular / Spring / base relationnelle) que méthodologique, pour
         mes projets futurs.

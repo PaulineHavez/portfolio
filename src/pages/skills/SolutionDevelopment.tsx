@@ -18,18 +18,18 @@ export default function SolutionDevelopment() {
       </p>
       <p className="text-body leading-relaxed">
         - les <strong>patterns et pratiques du projet</strong> — par exemple,
-        respecter les conventions de nommage en vigueur (comme le *camelCase*
+        respecter les conventions de nommage en vigueur (comme le <em>camelCase</em>
         pour les constantes) afin de garantir la cohérence du code au sein de
         l'équipe ;
       </p>
       <p className="text-body leading-relaxed">
         - l'utilisation d'un <strong>code actuel</strong>, s'appuyant sur les
         standards modernes du web et adapté aux principaux moteurs de rendu et
-        navigateurs.
+        navigateurs ;
       </p>
       <p className="text-body leading-relaxed">
         - la réutilisation du{" "}
-        <strong>code pre-existant et la refacotorisation si nécessaire</strong>,
+        <strong>code préexistant et sa refactorisation si nécessaire</strong>,
         en étudiant les fonctionnalités et solutions mises en place dans le
         projet.
       </p>
@@ -103,7 +103,7 @@ export default function SolutionDevelopment() {
         amont portent leurs fruits. Ma valeur ajoutée réside dans la{" "}
         <strong>discipline de développement</strong> : plutôt que de coder au
         fil de l'eau, j'ai fixé mes règles avant d'écrire la première ligne,
-        puis je m'y suis tenu. Ce projet me sert aussi de terrain d'entraînement
+        puis je m'y suis tenue. Ce projet me sert aussi de terrain d'entraînement
         à la maintenance : chaque bug rencontré est analysé, corrigé et devient
         un apprentissage.
       </p>

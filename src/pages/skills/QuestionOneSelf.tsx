@@ -22,7 +22,7 @@ export default function QuestionOneSelf() {
         simple cadre technique : elle touche aussi à la posture et au
         positionnement que l'on adopte au sein d'une équipe. Le développement,
         lorsqu'il se fait en équipe, est un <strong>travail collectif</strong> —
-        code reviews, pair programming, discussions d'architecture — et personne
+        revues de code, pair programming, discussions d'architecture — et personne
         ne détient seul la bonne réponse.
       </p>
       <p className="text-body leading-relaxed">
@@ -58,7 +58,7 @@ export default function QuestionOneSelf() {
       <p className="text-body leading-relaxed">
         Je suis apprenante et je travaille en entreprise au sein d'une équipe
         front, sur des sujets variés. Lorsque je propose des solutions, elles
-        sont régulièrement challengées par les reviewers de mon équipe, qui
+        sont régulièrement challengées par les relecteurs de mon équipe, qui
         mettent en lumière les écueils de mes propositions. C'est un exercice
         exigeant mais formateur, qui sollicite directement ma capacité de remise
         en question.
@@ -72,7 +72,7 @@ export default function QuestionOneSelf() {
         . La solution que j'avais mise en place demandait au client de réaliser
         un appel API par langue possible, et ce pour chaque page. Ma solution
         était fonctionnelle — les tests passaient, le besoin était couvert —
-        mais lors de la review de ma pull request, le développeur a pointé un
+        mais lors de la revue de code de ma pull request, le développeur a pointé un
         problème que je n'avais pas anticipé : cette approche pouvait causer de
         sérieux problèmes de performance, en particulier pour les pages
         affichant des articles de blog traduits en de nombreuses langues, où le
@@ -106,7 +106,7 @@ export default function QuestionOneSelf() {
         <strong>Place dans mon profil.</strong> Cette compétence occupe une
         place centrale dans mon métier de développeuse : elle est{" "}
         <strong>indispensable dès que l'on travaille en collectif</strong>. Sans
-        capacité de remise en question, les code reviews deviennent des
+        capacité de remise en question, les revues de code deviennent des
         conflits, et l'équipe perd en qualité comme en cohésion.
       </p>
       <p className="text-body leading-relaxed">
@@ -127,7 +127,7 @@ export default function QuestionOneSelf() {
         Je considère cette compétence comme <strong>acquise</strong> à ce stade
         de mon parcours, et je n'identifie pas de besoin de formation spécifique
         la concernant. À plus long terme, j'aimerais aussi passer « de l'autre
-        côté » : devenir moi-même une reviewer capable de challenger les
+        côté » : devenir moi-même une relectrice capable de challenger les
         solutions des autres avec la même bienveillance et la même exigence que
         celles dont je bénéficie aujourd'hui.
       </p>
@@ -141,7 +141,7 @@ export default function QuestionOneSelf() {
           className="text-primary underline hover:no-underline"
         >
           Gestion multilingue des pages avec le CMS Strapi — refonte de la
-          récupération des langues suite à une code review
+          récupération des langues à la suite d'une revue de code
         </NavLink>
       </p>
       <p className="text-body leading-relaxed">

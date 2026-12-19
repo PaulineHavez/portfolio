@@ -52,11 +52,11 @@ export default function DesignSolution() {
         Mes éléments de preuve
       </h2>
       <h3 className="text-xl font-semibold text-heading mt-6">
-        Concevoir de A à Z la génération d'une sitemap chez Fifteen
+        Concevoir de A à Z la génération d'un sitemap chez Fifteen
       </h3>
       <p className="text-body leading-relaxed">
         Durant mon alternance chez <strong>Fifteen</strong>, j'ai travaillé sur
-        la conception d'une <strong>sitemap</strong> pour un site. J'ai dû{" "}
+        la conception d'un <strong>sitemap</strong> pour un site. J'ai dû{" "}
         <strong>concevoir la solution de A à Z</strong>, ce qui recouvrait
         l'ensemble des choix de conception :
       </p>
@@ -70,7 +70,7 @@ export default function DesignSolution() {
       </p>
       <p className="text-body leading-relaxed">
         - l'<strong>utilisation de plugins et de middlewares</strong> afin de
-        générer la sitemap <strong>côté serveur</strong>.
+        générer le sitemap <strong>côté serveur</strong>.
       </p>
       <p className="text-body leading-relaxed">
         Au-delà du simple fonctionnement, mon objectif de conception était
@@ -81,7 +81,7 @@ export default function DesignSolution() {
         devaient être ajoutées.
       </p>
       <p className="text-body leading-relaxed">
-        <strong>Résultat et valeur ajoutée</strong> : la sitemap est générée
+        <strong>Résultat et valeur ajoutée</strong> : le sitemap est généré
         côté serveur de manière fiable, et la solution est structurée de façon à
         ce que son évolution ne nécessite pas de tout réécrire. Ma valeur
         ajoutée a été de ne pas me contenter d'une solution « qui marche » :
@@ -90,7 +90,7 @@ export default function DesignSolution() {
         en les organisant pour servir la lisibilité et la maintenabilité.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
-        Mon auto-critique
+        Mon autocritique
       </h2>
       <p className="text-body leading-relaxed">
         <strong>Mon niveau de maîtrise</strong> : cette compétence est{" "}

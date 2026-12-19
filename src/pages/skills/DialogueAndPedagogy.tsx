@@ -98,7 +98,7 @@ export default function DialogueAndPedagogy() {
         techniques ont été capables de produire et de pousser du code sur le
         repository du projet <strong>en autonomie</strong>, dans le temps
         contraint du hackathon. Ma valeur ajoutée a été de transformer une
-        barrière technique (outils inconnus, jargon, peur de "casser" quelque
+        barrière technique (outils inconnus, jargon, peur de « casser » quelque
         chose) en un cadre de travail accessible, permettant à toute l'équipe —
         tech comme non-tech — de contribuer réellement au livrable final.
       </p>
@@ -109,7 +109,7 @@ export default function DialogueAndPedagogy() {
         <strong>Mon niveau de maîtrise</strong> : dans le domaine du{" "}
         <strong>développement web</strong>, je considère{" "}
         <strong>maîtriser</strong> cette compétence. J'aime profondément
-        transmettre, et je suis convaincu que{" "}
+        transmettre, et je suis convaincue que{" "}
         <strong>
           le meilleur moyen de savoir si l'on a vraiment compris quelque chose
           est d'être capable de l'expliquer
@@ -118,7 +118,7 @@ export default function DialogueAndPedagogy() {
         domaine — avec une simplicité qui ne déforme pas la nature des notions
         expliquées. C'est un exercice exigeant : la vulgarisation ratée
         simplifie au point de rendre faux ; la vulgarisation réussie rend
-        accessibles des notions obscures à des non initiés en restant juste.
+        accessibles des notions obscures à des non-initiés en restant juste.
       </p>
       <p className="text-body leading-relaxed">
         <strong>Sa place dans mon profil</strong> : je considère cette
@@ -148,7 +148,7 @@ export default function DialogueAndPedagogy() {
       <p className="text-body leading-relaxed">
         Dans mon <strong>projet personnel et professionnel</strong>, cette
         compétence occupe une place durable : je souhaite continuer à jouer ce
-        rôle de "passeur" entre la technique et les métiers, que ce soit en
+        rôle de « passeur » entre la technique et les métiers, que ce soit en
         formant des collègues, en accompagnant des non-tech sur les outils d'IA,
         ou plus tard en encadrant des profils juniors.
       </p>

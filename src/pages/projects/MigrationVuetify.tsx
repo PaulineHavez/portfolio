@@ -59,9 +59,9 @@ export default function MigrationVuetify() {
         Les risques étaient donc significatifs : une migration de cette ampleur
         touche à l'ensemble de l'interface, et chaque composant migré devait
         rester fonctionnel pour ne pas dégrader l'expérience des utilisateurs ni
-        bloquer le travail du reste de l'équipe. En parralèle, nous devions
+        bloquer le travail du reste de l'équipe. En parallèle, nous devions
         toujours répondre aux besoins des clients. Notre temps était donc
-        répartis entre miration et développement de nouvelles fonctionnalités
+        réparti entre migration et développement de nouvelles fonctionnalités
         qui devaient être disponibles sur les deux applications.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
