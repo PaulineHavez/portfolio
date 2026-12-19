@@ -17,14 +17,22 @@ export default function Home() {
   return (
     <div className="homeContainer">
       <div className="textContent">
-        <p className="text-lg text-gray-500 mb-3">Salut, je suis Pauline 👋</p>
+        <p className="text-lg text-gray-500 mb-3">
+          Coder pour un monde plus juste.
+        </p>
         <h1 className="text-5xl md:text-4xl font-bold text-[#20123a] leading-tight">
           Une développeuse{" "}
           <span className="text-[#7d02a0]">{adjectives[adjectiveIndex]}</span>.
         </h1>
         <p className="text-gray-600 leading-relaxed mt-6 max-w-xl">
-          J'aime développer des applications de A à Z : de la définition du
-          produit à son développement, puis déploiement.
+          Curieuse, j'ai étudié des domaines variés et exercé différents
+          métiers.
+        </p>
+        <p className="text-gray-600 leading-relaxed mt-3 max-w-xl">
+          Aujourd'hui, je mets cette curiosité et mon implication au service de
+          mes projets de développement informatique. J'aime développer des
+          applications de A à Z : de la définition du produit à son
+          développement et son déploiement.
         </p>
         <div className="flex gap-4 mt-8">
           <NavLink
