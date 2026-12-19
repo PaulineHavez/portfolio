@@ -12,7 +12,21 @@ export default function SitemapNuxtStrapi() {
       <p className="text-body leading-relaxed">
         L'objectif de cette réalisation était de mettre en place un{" "}
         <strong>sitemap</strong> pour le site web sur lequel je travaille en
-        entreprise dans le cadre de mon alternance.
+        entreprise dans le cadre de mon alternance chez{" "}
+        <a
+          href="https://fifteen.eu/en"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-primary underline hover:no-underline"
+        >
+          Fifteen
+        </a>
+        .
+      </p>
+      <p className="text-body leading-relaxed">
+        Il s'agit de l'application <strong>Customer</strong> : le site web sur
+        lequel les utilisateurs des services de vélos proposés par Fifteen
+        peuvent se connecter pour voir leurs profiles et contrats de location.
       </p>
       <p className="text-body leading-relaxed">
         Un sitemap est un fichier (généralement au format XML) qui recense les

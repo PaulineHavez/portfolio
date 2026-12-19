@@ -131,6 +131,7 @@ const EVENTS: TimelineEvent[] = [
     description: "Boulinier Paris",
     label: "2019-2022",
     details: [
+      "Boulinier est une librairie de livres, CD, DVD et vinyles d'occasion.",
       "Achat et vente de livres, CD, DVD et vinyles d'occasion.",
       "Gestion des comptes et des stocks, ouverture et fermeture, tenue du magasin et de la caisse.",
       "Accueil de la clientèle et conseils.",
@@ -145,6 +146,7 @@ const EVENTS: TimelineEvent[] = [
     description: "SNCF Connect & Tech",
     label: "2023-2024",
     details: [
+      "SNCF Connect & Tech est la filiale numérique de SNCF Voyageurs : elle conçoit et développe SNCF Connect, l'application et le site de vente de billets de train et de services de mobilité.",
       "Création du site web de l'équipe : conception, design et développement avec TypeScript, Node.js, Express et Next.js.",
       "Adobe Campaign Classic : programmes JavaScript en lien avec les bases de données et d'autres connecteurs et outils.",
     ],
@@ -199,6 +201,7 @@ const EVENTS: TimelineEvent[] = [
     description: "Fifteen",
     label: "2025-2027",
     details: [
+      "Fifteen est une entreprise qui propose des services de vélos aux collectivités territoriales.",
       "Intégration dans une équipe de développeurs front pour participer au développement et à la maintenance de trois applications : Control, Customer et Analytics.",
     ],
     links: [{ label: "Fifteen", url: "https://fifteen.eu/fr/" }],
@@ -219,15 +222,31 @@ const getEndYear = (event: TimelineEvent): number => {
   return labelMatch ? Number(labelMatch[1]) : event.startYear;
 };
 
-// Places the popover above the card when there is room, otherwise below,
-// horizontally centered on the card and kept inside the viewport.
+// Places the popover above the card by default. It goes below only when it
+// does not fit above but fits below. When it fits on neither side, it takes
+// the larger side and its height is limited so that it scrolls instead of
+// overflowing the viewport. It is horizontally centered on the card.
 const placePopover = (card: HTMLElement, popover: HTMLElement) => {
+  popover.style.maxHeight = "";
   const cardRect = card.getBoundingClientRect();
   const popoverRect = popover.getBoundingClientRect();
 
-  const topWhenAbove = cardRect.top - POPOVER_GAP - popoverRect.height;
-  const hasRoomAbove = topWhenAbove >= VIEWPORT_MARGIN;
-  const top = hasRoomAbove ? topWhenAbove : cardRect.bottom + POPOVER_GAP;
+  const spaceAbove = cardRect.top - POPOVER_GAP - VIEWPORT_MARGIN;
+  const spaceBelow =
+    window.innerHeight - cardRect.bottom - POPOVER_GAP - VIEWPORT_MARGIN;
+  const fitsAbove = popoverRect.height <= spaceAbove;
+  const fitsBelow = popoverRect.height <= spaceBelow;
+  const isAbove = fitsAbove || (!fitsBelow && spaceAbove >= spaceBelow);
+
+  const availableHeight = isAbove ? spaceAbove : spaceBelow;
+  const popoverHeight = Math.min(popoverRect.height, availableHeight);
+  if (popoverHeight < popoverRect.height) {
+    popover.style.maxHeight = `${popoverHeight}px`;
+  }
+
+  const top = isAbove
+    ? cardRect.top - POPOVER_GAP - popoverHeight
+    : cardRect.bottom + POPOVER_GAP;
 
   const centeredLeft =
     cardRect.left + cardRect.width / 2 - popoverRect.width / 2;
@@ -236,7 +255,7 @@ const placePopover = (card: HTMLElement, popover: HTMLElement) => {
 
   popover.style.top = `${top}px`;
   popover.style.left = `${left}px`;
-  popover.dataset.placement = hasRoomAbove ? "top" : "bottom";
+  popover.dataset.placement = isAbove ? "top" : "bottom";
 };
 
 function EventCard(event: TimelineEvent) {

@@ -14,6 +14,7 @@ import Rigor from "./pages/skills/Rigor";
 import DialogueAndPedagogy from "./pages/skills/DialogueAndPedagogy";
 import Home from "./pages/Home";
 import GeneralSkills from "./pages/skills/General";
+import GeneralProjects from "./pages/projects/General";
 import Shopwise from "./pages/projects/Shopwise";
 import EcoCityGuide from "./pages/projects/EcoCityGuide";
 import HackathonIA from "./pages/projects/HackathonIA";
@@ -82,6 +83,10 @@ export const router = createBrowserRouter(
         {
           path: "/competences/sens-du-dialogue-et-pedagogie",
           element: <DialogueAndPedagogy />,
+        },
+        {
+          path: "/projets/general",
+          element: <GeneralProjects />,
         },
         {
           path: "/projets/shopwise",

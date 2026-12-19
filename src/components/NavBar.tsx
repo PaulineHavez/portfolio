@@ -41,6 +41,7 @@ const aboutLinks = [
 ];
 
 const projects = [
+  { label: "Vue générale", to: "/projets/general" },
   { label: "Shopwise", to: "/projets/shopwise" },
   { label: "Eco City Guide", to: "/projets/eco-city-guide" },
   { label: "Hackathon IA", to: "/projets/hackathon-ia" },

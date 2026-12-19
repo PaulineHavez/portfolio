@@ -10,10 +10,35 @@ export default function MigrationVuetify() {
         Présentation du projet
       </h2>
       <p className="text-body leading-relaxed">
-        Cette réalisation, effectuée pendant mon alternance, consistait à{" "}
+        Cette réalisation, effectuée pendant mon alternance chez{" "}
+        <a
+          href="https://fifteen.eu/en"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-primary underline hover:no-underline"
+        >
+          Fifteen
+        </a>
+        , consistait à{" "}
         <strong>migrer des composants de Vuetify 2 vers Vuetify 3</strong>, dans
         le cadre plus large de la migration de l'application de Vue 2 vers Vue
         3.
+      </p>
+      <p className="text-body leading-relaxed">
+        L'application concernée est{" "}
+        <a
+          href="https://fifteen.eu/en/resources/blog/fifteen-control-the-management-centre-for-your-bike-sharing-fleet-1"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-primary underline hover:no-underline"
+        >
+          <strong>Control</strong>
+        </a>
+        , le centre de gestion des flottes de vélos en libre-service : les
+        opérateurs y suivent en temps réel les vélos et les stations sur une
+        carte, consultent les pannes remontées automatiquement, effectuent des
+        actions à distance (ajouter une station, désactiver un vélo défectueux)
+        et gèrent les abonnés.
       </p>
       <p className="text-body leading-relaxed">
         Vuetify est une bibliothèque de composants d'interface pour Vue.js : la
