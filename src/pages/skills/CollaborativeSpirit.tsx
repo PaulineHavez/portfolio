@@ -123,6 +123,17 @@ export default function CollaborativeSpirit() {
           je suis convaincue que l'intelligence collective permet d'arriver à de
           belles choses si tout le monde y met du sien
         </strong>
+        . Mais avoir l'esprit collaboratif ne suffit pas : encore faut-il{" "}
+        <strong>savoir le mettre en pratique dans son métier</strong>. En
+        développement, cela passe par exemple par la rédaction d'une
+        documentation pertinente, utile au reste de l'équipe, ou par le fait
+        d'avertir ses collègues de l'arrivée de nouvelles fonctionnalités et des
+        bugs identifiés. Si je maîtrise bien l'esprit collaboratif, je dois
+        encore affiner ma connaissance de l'ensemble des{" "}
+        <strong>
+          besoins concrets de collaboration au sein d'une équipe de
+          développement informatique
+        </strong>
         .
       </p>
       <p className="text-body leading-relaxed">

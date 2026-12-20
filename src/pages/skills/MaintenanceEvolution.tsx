@@ -109,7 +109,13 @@ export default function MaintenanceEvolution() {
           évolutives
         </strong>
         . La maintenabilité cesse progressivement d'être une vérification a
-        posteriori pour devenir un critère présent dès la conception.
+        posteriori pour devenir un critère présent dès la conception. J'ai
+        toutefois encore du travail sur{" "}
+        <strong>
+          l'apprentissage des enjeux d'une solution maintenable et évolutive
+        </strong>{" "}
+        : identifier ce qui rendra une solution difficile à faire évoluer, et
+        anticiper ses besoins de maintenance avant qu'ils ne se présentent.
       </p>
       <p className="text-body leading-relaxed">
         <strong>Sa place dans mon profil</strong> : cette compétence gagne en

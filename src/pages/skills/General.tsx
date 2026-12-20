@@ -17,14 +17,14 @@ const data = {
   datasets: [
     {
       label: "Compétences techniques",
-      data: [3, 3, 3, 3, 3, 4, 0, 0, 0, 0],
+      data: [4.5, 3.4, 3, 3.5, 3, 4, 0, 0, 0, 0],
       fill: true,
       backgroundColor: "rgba(42, 120, 214, 0.15)",
       borderColor: "rgb(42, 120, 214)",
     },
     {
       label: "Compétences humaines",
-      data: [0, 0, 0, 0, 0, 0, 5, 4, 4, 4],
+      data: [0, 0, 0, 0, 0, 0, 4.5, 3.5, 4, 4],
       fill: true,
       backgroundColor: "rgba(27, 175, 122, 0.15)",
       borderColor: "rgb(27, 175, 122)",
