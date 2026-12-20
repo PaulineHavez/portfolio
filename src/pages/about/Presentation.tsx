@@ -13,7 +13,7 @@ export default function Presentation() {
       <p className="text-body leading-relaxed">
         En effet, <strong>l'engagement</strong> pour les causes qui m'importent
         a toujours guidé mes choix professionnels et personnels. C'est ainsi que
-        j'ai donné des cours de français à des migrants, ou bien encore que je
+        j'ai donné des cours de français à des migrants par le passé et que je
         suis aujourd'hui apprentie développeuse au sein d'une entreprise dont
         l'activité est de proposer des services de vélos à des collectivités
         territoriales.
@@ -84,9 +84,9 @@ export default function Presentation() {
         reconversion professionnelle pour devenir développeuse.
       </p>
       <p className="text-body leading-relaxed">
-        De fil en aiguille, j'ai pu réaliser que ce métier faisait appel à des
-        qualités et compétences qui me sont chères : l'esprit d'équipe, la
-        créativité, le raisonnement et la curiosité.
+        De fil en aiguille, j'ai réalisé que ce métier fait appel à des qualités
+        et compétences qui me sont chères : l'esprit d'équipe, la créativité, le
+        raisonnement et la curiosité.
       </p>
       <p className="text-body leading-relaxed">
         À l'issue de mon alternance, je souhaite exercer le métier de{" "}
@@ -106,7 +106,7 @@ export default function Presentation() {
       </p>
       <p className="text-body leading-relaxed">
         Cet usage responsable passe aussi par la <strong>sobriété</strong> :
-        connaître sa propre consommation, avoir conscience des{" "}
+        connaître sa propre consommation de tokens, avoir conscience des{" "}
         <strong>enjeux environnementaux et sociaux</strong> liés à l'IA, et ne
         l'utiliser qu'à bon escient, lorsqu'elle apporte une réelle valeur.
       </p>
@@ -119,8 +119,8 @@ export default function Presentation() {
         biais de l'étude de la philosophie et de la sociologie. L'univers du
         développement informatique m'offre une nouvelle grille de lecture du
         monde et me fournit de nouveaux outils : capacité d'abstraction,
-        conception de solution, étude d'un problème, et conception et mise en
-        place d'une solution.
+        conception de solution, étude d'un problème, conception et mise en place
+        d'une solution.
       </p>
       <p className="text-body leading-relaxed">
         Ces clés et ces outils ne peuvent que s'avérer fort utiles lorsque l'on

@@ -30,7 +30,7 @@ export default function Home() {
         </p>
         <p className="text-gray-600 leading-relaxed mt-3 max-w-xl">
           Aujourd'hui, je mets cette curiosité et mon implication au service de
-          mes projets de développement informatique. J'aime développer des
+          mes projets de développement informatique. J'aime concevoir des
           applications de A à Z : de la définition du produit à son
           développement et son déploiement.
         </p>

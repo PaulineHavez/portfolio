@@ -20,7 +20,7 @@ export default function EcoCityGuide() {
         bout en bout : définition des fonctionnalités attendues pour le MVP (
         <em>Minimum Viable Product</em>), choix des stacks techniques,
         développement, tests et déploiement. Ce travail a été réalisé en équipe,
-        parfois en <em>pair coding</em>, parfois en mettant en commun nos
+        parfois en pair coding, parfois en mettant en commun nos
         travaux respectifs.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
@@ -57,7 +57,7 @@ export default function EcoCityGuide() {
       <p className="text-body leading-relaxed">
         <strong>Les acteurs et les interactions :</strong> l'équipe était
         composée de quatre développeurs en formation. Les interactions étaient
-        constantes : sessions de <em>pair coding</em>, mises en commun
+        constantes : sessions de pair coding, mises en commun
         régulières du travail de chacun, et revues de code mutuelles. Nous avons
         notamment suivi la méthodologie Scrum avec des dailys, et créé des user
         stories ainsi que les tickets associés dans Jira.
@@ -74,14 +74,14 @@ export default function EcoCityGuide() {
         quasiment <em>no code</em>, j'ai appris à cette occasion les bonnes
         pratiques du développement collaboratif : les revues de code ou bien
         encore l'absence de commentaires non résolus dans une{" "}
-        <em>pull request</em>.
+        pull request.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
         Les lendemains du projet
       </h2>
       <p className="text-body leading-relaxed">
         Dans la continuité immédiate du projet, j'ai construit mon exposé de
-        soutenance en me basant sur cette réalisation, et j'ai{" "}
+        soutenance en me basant sur cette réalisation et j'ai{" "}
         <strong>réussi le titre Concepteur Développeur d'Applications</strong>.
         Ce projet a donc pleinement rempli son rôle de fil conducteur de la
         formation.

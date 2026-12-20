@@ -17,7 +17,7 @@ export default function Rigor() {
         chaque étape du travail : le code nécessite d'analyser la situation avec
         rigueur, d'identifier les pistes potentielles, puis de mettre en place
         une solution optimale sans coquille ni erreur. Cela passe aussi par des
-        détails qui n'en sont pas : ne pas laisser traîner de <code>console.log</code> dans
+        détails qui n'en sont pas : ne pas laisser traîner de <code> console.log</code> dans
         le code livré, soigner ses commentaires, penser aux cas de tests. La
         rigueur s'exerce également lors des revues de code : relire le
         code d'un collègue demande beaucoup d'attention, car il faut comprendre
@@ -61,7 +61,7 @@ export default function Rigor() {
         <strong>Shopwise</strong> est un projet d'école qui m'a demandé une
         <strong>
           {" "}
-          grande rigueur dans le développement de la solution, et ce dès
+          grande rigueur dans le développement de la solution et ce dès
           l'organisation du travail{" "}
         </strong>
         : j'ai créé des issues sur GitHub et découpé le travail à réaliser avec
@@ -94,11 +94,11 @@ export default function Rigor() {
       </h2>
       <p className="text-body leading-relaxed">
         <strong>Niveau de maîtrise.</strong> Je maîtrise{" "}
-        <strong>partiellement cette compétence</strong> : je suis de nature
+        <strong>partiellement cette compétence</strong> : je suis
         rigoureuse, mais j'ai encore des réflexes à consolider qui affineront
         progressivement ma rigueur d'un point de vue développement — penser
         systématiquement à tous les cas de tests, ne jamais laisser de
-        <code>console.log</code>, écrire des commentaires précis.
+        <code> console.log</code>, écrire des commentaires précis.
       </p>
       <p className="text-body leading-relaxed">
         <strong>Place dans mon profil.</strong> Cette compétence est prioritaire
@@ -122,8 +122,7 @@ export default function Rigor() {
       <p className="text-body leading-relaxed">
         <strong>Mon conseil.</strong> Pour la développer, il faut développer,
         tout simplement : c'est en pratiquant que l'on identifie les patterns
-        réguliers — les commentaires à préciser, les <code>console.log</code> à ne pas
-        oublier de retirer, les cas de tests à penser — qui reviennent
+        réguliers — les commentaires à préciser, les <code> console.log</code> à retirer, les cas de tests à penser — qui reviennent
         systématiquement. C'est cette répétition qui permet d'acquérir des
         réflexes naturels pour appliquer les bonnes pratiques sans y penser.
       </p>
@@ -142,7 +141,7 @@ export default function Rigor() {
         </strong>{" "}
         — notamment grâce aux retours de revues de code de mon équipe — afin de
         m'améliorer en continu. Il s'agit moins d'une formation théorique que
-        d'une autoformation par la pratique : chaque projet, chaque PR et chaque
+        d'une autoformation par la pratique : chaque projet, chaque pull request et chaque
         retour de revue de code est une occasion d'affiner mes réflexes. À terme, je
         souhaite que cette rigueur me permette aussi d'être une relectrice fiable
         pour mon équipe, capable de détecter les imprécisions dans le code des

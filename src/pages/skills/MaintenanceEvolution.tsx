@@ -75,13 +75,13 @@ export default function MaintenanceEvolution() {
         reproductible.
       </p>
       <h3 className="text-xl font-semibold text-heading mt-6">
-        Valider des PR de montées de dépendances
+        Valider des pull requests de montées de dépendances
       </h3>
       <p className="text-body leading-relaxed">
         Toujours chez Fifteen, j'ai également{" "}
         <strong>validé des pull requests de montées de dépendances</strong> :
         lorsqu'une librairie du projet était mise à jour, mon rôle était de
-        relire la PR et de{" "}
+        relire la pull request et de{" "}
         <strong>vérifier que la montée de dépendance n'avait rien cassé</strong>{" "}
         — en contrôlant les changements apportés par la nouvelle version et en
         testant les fonctionnalités susceptibles d'être impactées.
@@ -130,11 +130,11 @@ export default function MaintenanceEvolution() {
         , sur les <strong>enjeux de maintenance</strong> et sur les{" "}
         <strong>problématiques réellement rencontrées</strong> par les équipes.
         La maintenance ne s'apprend pas dans l'abstrait : c'est en vivant une
-        vraie migration, en subissant un vrai breaking change, qu'on comprend
-        pourquoi les processus rigoureux existent. Mon conseil : documenter ses
-        propres protocoles — comme je l'ai fait pour Vuetify — car formaliser sa
-        démarche, c'est à la fois fiabiliser son travail présent et capitaliser
-        pour les migrations futures.
+        vraie migration, en subissant un vrai breaking change que nous
+        comprenons pourquoi les processus rigoureux existent. Mon conseil :
+        documenter ses propres protocoles — comme je l'ai fait pour Vuetify —
+        car formaliser sa démarche, c'est à la fois fiabiliser son travail
+        présent et capitaliser pour les migrations futures.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
         Mon évolution dans cette compétence
@@ -173,7 +173,7 @@ export default function MaintenanceEvolution() {
           to="/projets/migration-vuetify"
           className="text-primary underline hover:no-underline"
         >
-          Migration Vuetify 2 → 3 — protocole de migration et validation de PR
+          Migration Vuetify 2 → 3 — protocole de migration et validation de pull requests
           de montées de dépendances
         </NavLink>
       </p>

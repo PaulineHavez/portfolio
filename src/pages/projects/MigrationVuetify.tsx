@@ -10,16 +10,8 @@ export default function MigrationVuetify() {
         Présentation du projet
       </h2>
       <p className="text-body leading-relaxed">
-        Cette réalisation, effectuée pendant mon alternance chez{" "}
-        <a
-          href="https://fifteen.eu/en"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-primary underline hover:no-underline"
-        >
-          Fifteen
-        </a>
-        , consistait à{" "}
+        Cette réalisation, effectuée pendant mon alternance chez Fifteen ,
+        consistait à{" "}
         <strong>migrer des composants de Vuetify 2 vers Vuetify 3</strong>, dans
         le cadre plus large de la migration de l'application de Vue 2 vers Vue
         3.
@@ -38,7 +30,7 @@ export default function MigrationVuetify() {
         opérateurs y suivent en temps réel les vélos et les stations sur une
         carte, consultent les pannes remontées automatiquement, effectuent des
         actions à distance (ajouter une station, désactiver un vélo défectueux)
-        et gèrent les abonnés.
+        et gèrent les utilisateurs.
       </p>
       <p className="text-body leading-relaxed">
         Vuetify est une bibliothèque de composants d'interface pour Vue.js : la
@@ -79,7 +71,7 @@ export default function MigrationVuetify() {
         <strong>Ce que j'ai fait :</strong> afin de migrer ces composants, je me
         suis appuyée sur la <strong>documentation de Vue et Vuetify</strong>,
         j'ai étudié les composants déjà migrés par l'équipe, puis j'ai créé un{" "}
-        <strong>mini-protocole à suivre</strong> pour ne rien oublier lors des
+        <strong>protocole à suivre</strong> pour ne rien oublier lors des
         migrations afin de m'assurer que chaque nouveau composant était
         pleinement fonctionnel. Ce protocole m'a permis de systématiser la
         démarche et de fiabiliser mon travail.

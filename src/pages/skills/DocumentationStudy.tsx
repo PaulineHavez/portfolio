@@ -98,7 +98,8 @@ export default function DocumentationStudy() {
       </h3>
       <p className="text-body leading-relaxed">
         Enfin, pour construire le <strong>sitemap</strong> d'un site (voir ma
-        réalisation sur la conception de solution), j'ai étudié les{" "}
+        réalisation sur la mise en place d'un sitemap dynamique Nuxt & Strapi),
+        j'ai étudié les{" "}
         <strong>articles et la documentation de Google sur le SEO</strong> :
         comprendre ce qu'attend un moteur de recherche d'un sitemap, ses
         formats, ses règles et ses bonnes pratiques. Cette étude illustre une
@@ -160,8 +161,8 @@ export default function DocumentationStudy() {
         objectif à moyen terme est de faire de cette compétence un réflexe
         d'expert : être capable d'aborder n'importe quelle nouvelle technologie
         ou documentation — même complexe ou volumineuse — et d'en extraire
-        rapidement l'information fiable dont j'ai besoin, en combinant
-        intelligemment documentation officielle, recherche web et IA.
+        rapidement l'information dont j'ai besoin, en combinant intelligemment
+        documentation officielle, recherche web et IA.
       </p>
       <p className="text-body leading-relaxed">
         <strong>Le chemin, encore et toujours, c'est la pratique</strong> :
@@ -207,8 +208,8 @@ export default function DocumentationStudy() {
           to="/projets/shopwise"
           className="text-primary underline hover:no-underline"
         >
-          Shopwise — étude de la documentation Angular et Spring pour cadrer
-          les choix techniques du projet
+          Shopwise — étude de la documentation Angular et Spring pour cadrer les
+          choix techniques du projet
         </NavLink>
       </p>
       <p className="text-body leading-relaxed">

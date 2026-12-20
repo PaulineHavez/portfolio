@@ -113,10 +113,7 @@ const EVENTS: TimelineEvent[] = [
     title: "Master 2 Philosophie du droit",
     description: "Université Paris Assas",
     label: "2019-2020",
-    details: [
-      "Étude de la philosophie du droit et de la politique.",
-      "Mémoire sur le devoir de mémoire.",
-    ],
+    details: ["Étude de la philosophie du droit et de la politique."],
     links: [
       {
         label: "Master 2 à l'Université Paris Assas",
@@ -165,10 +162,13 @@ const EVENTS: TimelineEvent[] = [
     label: "2023-2024",
     details: [
       "Diplôme RNCP37873 Concepteur développeur d'applications (niveau 6), soutenance passée en septembre 2024.",
-      "Étude des technologies back-end et front-end, et conception de bases de données.",
+      "Étude des technologies back-end et front-end, conception de bases de données.",
     ],
     links: [
-      { label: "Wild Code School", url: "https://www.wildcodeschool.com/" },
+      {
+        label: "Wild Code School",
+        url: "https://www.wildcodeschool.com/formation-concepteur-developpeur-application",
+      },
       {
         label: "Fiche RNCP37873",
         url: "https://repertoirenationaldescertificationsprofessionnelles.fr/RNCP37873.html",
@@ -227,6 +227,9 @@ const getEndYear = (event: TimelineEvent): number => {
 // the larger side and its height is limited so that it scrolls instead of
 // overflowing the viewport. It is horizontally centered on the card.
 const placePopover = (card: HTMLElement, popover: HTMLElement) => {
+  // Removing the height limit to measure the popover resets its scroll
+  // position, so it is saved here and restored at the end.
+  const previousScrollTop = popover.scrollTop;
   popover.style.maxHeight = "";
   const cardRect = card.getBoundingClientRect();
   const popoverRect = popover.getBoundingClientRect();
@@ -256,6 +259,7 @@ const placePopover = (card: HTMLElement, popover: HTMLElement) => {
   popover.style.top = `${top}px`;
   popover.style.left = `${left}px`;
   popover.dataset.placement = isAbove ? "top" : "bottom";
+  popover.scrollTop = previousScrollTop;
 };
 
 function EventCard(event: TimelineEvent) {
@@ -313,11 +317,18 @@ function EventCard(event: TimelineEvent) {
         placePopover(cardRef.current, popoverRef.current);
       }
     };
+    // Scrolling inside the popover does not move the card: no repositioning.
+    const updatePositionOnScroll = (scrollEvent: Event) => {
+      const isPopoverScroll =
+        scrollEvent.target instanceof Node &&
+        Boolean(popoverRef.current?.contains(scrollEvent.target));
+      if (!isPopoverScroll) updatePosition();
+    };
     updatePosition();
-    window.addEventListener("scroll", updatePosition, true);
+    window.addEventListener("scroll", updatePositionOnScroll, true);
     window.addEventListener("resize", updatePosition);
     return () => {
-      window.removeEventListener("scroll", updatePosition, true);
+      window.removeEventListener("scroll", updatePositionOnScroll, true);
       window.removeEventListener("resize", updatePosition);
     };
   }, [isPopoverOpen]);
@@ -433,9 +444,8 @@ export default function Curriculum() {
       <header>
         <h1>Mon parcours</h1>
         <p>
-          Frise chronologique représentant mes études et expériences
-          professionnelles pertinentes depuis 2014 : survolez une carte pour en
-          savoir plus.
+          Frise chronologique représentant mes expériences pertinentes depuis
+          2014 : survolez une carte pour en savoir plus.
         </p>
       </header>
 
@@ -580,6 +590,7 @@ const styles = `
   width: min(340px, calc(100vw - 16px));
   max-height: calc(100vh - 16px);
   overflow-y: auto;
+  overscroll-behavior: contain;
   background: var(--card-background);
   border-radius: 12px;
   border: 1px solid rgba(22, 35, 47, 0.08);

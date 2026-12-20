@@ -13,19 +13,10 @@ export default function HackathonIA() {
       <p className="text-body leading-relaxed">
         Ce troisième projet est un <strong>hackathon autour de l'IA</strong>{" "}
         impliquant des profils techniques et non techniques. Cette expérience a
-        eu lieu pendant mon alternance chez{" "}
-        <a
-          href="https://fifteen.eu/en"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-primary underline hover:no-underline"
-        >
-          Fifteen
-        </a>
-        . Le but était de construire, en deux
-        jours seulement, une application s'appuyant sur un outil utilisant
-        l'intelligence artificielle et pouvant servir concrètement à
-        l'entreprise.
+        eu lieu pendant mon alternance chez Fifteen . Le but était de
+        construire, en deux jours seulement, une application s'appuyant sur un
+        outil utilisant l'intelligence artificielle et pouvant servir
+        concrètement à l'entreprise.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
         Objectifs, contexte, enjeux et risques
@@ -41,9 +32,9 @@ export default function HackathonIA() {
       <p className="text-body leading-relaxed">
         Le contexte du hackathon imposait des contraintes fortes : un délai de
         deux jours, une équipe mixte composée de profils techniques et non
-        techniques, et l'obligation d'aboutir à une démonstration fonctionnelle.
+        techniques et l'obligation d'aboutir à une démonstration fonctionnelle.
         Les principaux risques étaient de ne pas réussir à livrer un produit
-        démontrable dans le temps imparti, et de ne pas parvenir à faire
+        démontrable dans le temps imparti et de ne pas parvenir à faire
         contribuer efficacement les membres non techniques de l'équipe.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
@@ -70,14 +61,14 @@ export default function HackathonIA() {
         <strong>Mon rôle et les interactions :</strong> j'ai joué un rôle de
         transmission auprès des membres non techniques. Je leur ai expliqué le
         fonctionnement d'un environnement de développement ainsi que celui de
-        GitHub, comment utiliser l'IA pour coder rapidement, et comment envoyer
+        GitHub, comment utiliser l'IA pour coder rapidement et comment envoyer
         du code depuis son environnement local vers le repository dédié. Cette
         dimension pédagogique a été essentielle pour que toute l'équipe puisse
         réellement contribuer au projet. J'ai bien sûr aussi participé au débat
         et au développement du produit, notamment côté back-end.
       </p>
       <p className="text-body leading-relaxed">
-        <strong>Les résultats :</strong> nous avons codé le projet ensemble et,
+        <strong>Les résultats :</strong> nous avons codé le projet ensemble et
         après une démonstration finale devant un jury, nous avons remporté le{" "}
         <strong>deuxième prix du hackathon</strong>. Pour moi, ce résultat
         valide à la fois ma capacité technique et ma capacité à transmettre ;

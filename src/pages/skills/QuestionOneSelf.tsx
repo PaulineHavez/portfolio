@@ -15,7 +15,7 @@ export default function QuestionOneSelf() {
         <strong>
           savoir questionner sa propre solution et son propre raisonnement
         </strong>{" "}
-        : accepter que son analyse d'un problème puisse être incomplète, et
+        : accepter que son analyse d'un problème puisse être incomplète et
         accueillir les critiques de ses collègues comme une opportunité
         d'amélioration plutôt que comme une attaque. Dans un contexte
         professionnel de développement logiciel, cette compétence dépasse le
@@ -70,13 +70,13 @@ export default function QuestionOneSelf() {
           CMS Strapi
         </strong>
         . La solution que j'avais mise en place demandait au client de réaliser
-        un appel API par langue possible, et ce pour chaque page. Ma solution
+        un appel API par langue possible et ce pour chaque page. Ma solution
         était fonctionnelle — les tests passaient, le besoin était couvert —
         mais lors de la revue de code de ma pull request, le développeur a pointé un
         problème que je n'avais pas anticipé : cette approche pouvait causer de
         sérieux problèmes de performance, en particulier pour les pages
         affichant des articles de blog traduits en de nombreuses langues, où le
-        nombre d'appels explosait.
+        nombre d'appels exploserait.
       </p>
       <p className="text-body leading-relaxed">
         J'ai alors dû remettre en question mon analyse du problème,{" "}
@@ -125,7 +125,7 @@ export default function QuestionOneSelf() {
       </h2>
       <p className="text-body leading-relaxed">
         Je considère cette compétence comme <strong>acquise</strong> à ce stade
-        de mon parcours, et je n'identifie pas de besoin de formation spécifique
+        de mon parcours et je n'identifie pas de besoin de formation spécifique
         la concernant. À plus long terme, j'aimerais aussi passer « de l'autre
         côté » : devenir moi-même une relectrice capable de challenger les
         solutions des autres avec la même bienveillance et la même exigence que

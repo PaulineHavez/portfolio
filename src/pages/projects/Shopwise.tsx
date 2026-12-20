@@ -17,6 +17,18 @@ export default function Shopwise() {
         des clients, des stocks, des ventes et des rendez-vous, ainsi que la
         mise en place d'une politique de fidélisation.
       </p>
+      <p className="text-body leading-relaxed">
+        Le code source du projet est disponible sur{" "}
+        <a
+          href="https://github.com/PaulineHavez/shopwise"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-primary underline hover:no-underline"
+        >
+          GitHub
+        </a>
+        .
+      </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
         Objectifs, contexte, enjeux et risques
       </h2>

@@ -12,21 +12,13 @@ export default function SitemapNuxtStrapi() {
       <p className="text-body leading-relaxed">
         L'objectif de cette réalisation était de mettre en place un{" "}
         <strong>sitemap</strong> pour le site web sur lequel je travaille en
-        entreprise dans le cadre de mon alternance chez{" "}
-        <a
-          href="https://fifteen.eu/en"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-primary underline hover:no-underline"
-        >
-          Fifteen
-        </a>
-        .
+        entreprise dans le cadre de mon alternance chez Fifteen.
       </p>
       <p className="text-body leading-relaxed">
         Il s'agit de l'application <strong>Customer</strong> : le site web sur
         lequel les utilisateurs des services de vélos proposés par Fifteen
-        peuvent se connecter pour voir leur profil et leurs contrats de location.
+        peuvent se connecter pour voir leur profil et leurs contrats de
+        location.
       </p>
       <p className="text-body leading-relaxed">
         Un sitemap est un fichier (généralement au format XML) qui recense les
@@ -83,13 +75,14 @@ export default function SitemapNuxtStrapi() {
         si d'autres pages sont ajoutées plus tard.
       </p>
       <p className="text-body leading-relaxed">
-        - <strong>Développement et revue de code</strong> : après discussion, j'ai mis
-        en place la solution retenue, puis je l'ai soumise en revue de code.
+        - <strong>Développement et revue de code</strong> : après discussion,
+        j'ai mis en place la solution retenue, puis je l'ai soumise en revue de
+        code.
       </p>
       <p className="text-body leading-relaxed">
         <strong>Les acteurs et les interactions :</strong> ce travail s'est fait
         en interaction constante avec mon équipe de développeurs, en amont pour
-        le choix de la solution, et en aval lors de la revue de code.
+        le choix de la solution et en aval lors de la revue de code.
       </p>
       <p className="text-body leading-relaxed">
         <strong>Les résultats :</strong> la revue de code a été rapide, et le
@@ -112,18 +105,17 @@ export default function SitemapNuxtStrapi() {
       </h2>
       <p className="text-body leading-relaxed">
         En développant cette solution, j'ai réalisé qu'il n'existe pas toujours
-        de solution idéale d'un point de vue performance et maintenabilité, et
-        que cette dernière doit s'adapter au projet : il n'est pas toujours
-        possible de mettre en place une solution entièrement dynamique à
-        laquelle il ne serait plus jamais nécessaire de penser au fil du
-        développement. Le compromis entre automatisation, performance et
+        de solution idéale d'un point de vue performance et maintenabilité : il
+        n'est pas toujours possible de mettre en place une solution entièrement
+        dynamique à laquelle il ne serait plus jamais nécessaire de penser au
+        fil du développement. Le compromis entre automatisation, performance et
         maintenabilité fait partie intégrante du métier.
       </p>
       <p className="text-body leading-relaxed">
         J'ai également dû faire preuve de <strong>rigueur</strong> en
         développant cette solution : respecter les conventions de nommage ou
-        bien encore faire un usage correct de <em>helpers</em>,{" "}
-        <em>middlewares</em> et <em>plugins</em> au bon moment.
+        bien encore faire un usage correct de helpers, middlewares et plugins au
+        bon moment.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
         Compétences rattachées à cette réalisation

@@ -56,7 +56,7 @@ export default function DialogueAndPedagogy() {
         alternance
       </h3>
       <p className="text-body leading-relaxed">
-        Pendant mon alternance, j'ai participé à un{" "}
+        Pendant mon alternance chez Fifteen, j'ai participé à un{" "}
         <strong>hackathon autour de l'IA</strong> qui impliquait des
         collaborateurs <strong>non techniques</strong>. Mon rôle a dépassé le
         simple développement : j'ai pris en charge la{" "}
@@ -125,10 +125,10 @@ export default function DialogueAndPedagogy() {
         compétence comme <strong>centrale</strong> dans mon métier de
         développeur et dans mon futur profil d'expert en ingénierie. La
         technique seule ne suffit pas : un ingénieur qui ne sait pas expliquer
-        ses choix aux métiers, aux dirigeants ou à ses pairs perd une grande
-        partie de son impact. À l'heure où les décisions techniques se prennent
-        de plus en plus collectivement avec des non-tech, cette compétence est
-        un <strong>différenciateur professionnel</strong>.
+        ses choix aux profils métier, aux dirigeants ou à ses pairs perd une
+        grande partie de son impact. À l'heure où les solutions techniques sont
+        de plus en plus implémentées avec l'IA, cette compétence est un{" "}
+        <strong>différenciateur professionnel</strong>.
       </p>
       <p className="text-body leading-relaxed">
         <strong>Mon recul et mes conseils</strong> : le conseil que je me donne

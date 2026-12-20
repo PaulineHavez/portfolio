@@ -77,7 +77,7 @@ export default function LogicalReasoning() {
         et les prémisses (comment la réactivité est censée fonctionner), puis{" "}
         <strong>tester et expérimenter</strong> pour confronter ces prémisses à
         la réalité — formuler une hypothèse sur le comportement d'un composable
-        ou d'une computed, écrire un cas de test, observer le résultat, et
+        ou d'une computed, écrire un cas de test, observer le résultat et
         ajuster ma compréhension lorsque l'observation contredisait mon
         hypothèse.
       </p>
@@ -137,7 +137,7 @@ export default function LogicalReasoning() {
         porter cette compétence à un niveau me permettant d'aborder sereinement
         des problèmes de code de <strong>haute complexité</strong> : à moyen
         terme, mon objectif est de raisonner avec la même aisance sur des
-        systèmes complexes que sur des problèmes simples aujourd'hui, et d'
+        systèmes complexes que sur des problèmes simples et d'
         <strong>accroître ma vélocité</strong> — c'est-à-dire réduire le temps
         entre l'apparition d'un problème et l'identification de sa cause ou de
         sa solution.
@@ -149,7 +149,7 @@ export default function LogicalReasoning() {
         confronter à des{" "}
         <strong>problèmes de code encore plus exigeants</strong> — dans mes
         projets d'alternance comme dans mes projets personnels —, et poursuivre
-        la lecture approfondie des documentations et des sources des outils que
+        la lecture approfondie des documentations des outils que
         j'utilise. Cette autoformation continue, faite de pratique délibérée et
         d'étude, est le moyen le plus direct de renforcer ma capacité de
         raisonnement logique et la rapidité avec laquelle je la mobilise.

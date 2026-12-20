@@ -81,13 +81,13 @@ export default function DesignSolution() {
         devaient être ajoutées.
       </p>
       <p className="text-body leading-relaxed">
-        <strong>Résultat et valeur ajoutée</strong> : le sitemap est généré
-        côté serveur de manière fiable, et la solution est structurée de façon à
-        ce que son évolution ne nécessite pas de tout réécrire. Ma valeur
-        ajoutée a été de ne pas me contenter d'une solution « qui marche » :
-        j'ai pensé la solution comme un composant durable du projet, en assumant
-        l'ensemble des choix techniques — librairies, helpers, middlewares — et
-        en les organisant pour servir la lisibilité et la maintenabilité.
+        <strong>Résultat et valeur ajoutée</strong> : le sitemap est généré côté
+        serveur de manière fiable, et la solution est structurée de façon à ce
+        que son évolution ne nécessite pas de tout réécrire. Ma valeur ajoutée a
+        été de ne pas me contenter d'une solution « qui marche » : j'ai pensé la
+        solution comme un composant durable du projet, en assumant l'ensemble
+        des choix techniques — librairies, helpers, middlewares — et en les
+        organisant pour servir la lisibilité et la maintenabilité.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
         Mon autocritique
@@ -146,7 +146,7 @@ export default function DesignSolution() {
         d'architecture de mon alternance —, et{" "}
         <strong>apprendre davantage de design patterns</strong> par
         l'auto-formation : lecture d'ouvrages et d'articles de référence sur les
-        patterns, documentation, et mise en pratique systématique de chaque
+        patterns, documentation et mise en pratique systématique de chaque
         pattern étudié dans un cas concret, car un pattern ne s'acquiert
         réellement qu'en l'implémentant.
       </p>
