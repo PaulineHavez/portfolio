@@ -222,6 +222,14 @@ const getEndYear = (event: TimelineEvent): number => {
   return labelMatch ? Number(labelMatch[1]) : event.startYear;
 };
 
+// Most recent first. The horizontal layout places each card explicitly on the
+// grid, so this order only matters for the vertical (mobile) layout.
+const EVENTS_MOST_RECENT_FIRST = [...EVENTS].sort(
+  (first, second) =>
+    getEndYear(second) - getEndYear(first) ||
+    second.startYear - first.startYear,
+);
+
 // Places the popover above the card by default. It goes below only when it
 // does not fit above but fits below. When it fits on neither side, it takes
 // the larger side and its height is limited so that it scrolls instead of
@@ -445,7 +453,9 @@ export default function Curriculum() {
         <h1>Mon parcours</h1>
         <p>
           Frise chronologique représentant mes expériences pertinentes depuis
-          2014 : survolez une carte pour en savoir plus.
+          2014 : <span className="hint-desktop">survolez</span>
+          <span className="hint-mobile">touchez</span> une carte pour en savoir
+          plus.
         </p>
       </header>
 
@@ -454,7 +464,7 @@ export default function Curriculum() {
           className="timeline"
           style={{ "--year-count": YEAR_COUNT } as React.CSSProperties}
         >
-          {EVENTS.map((event) => (
+          {EVENTS_MOST_RECENT_FIRST.map((event) => (
             <EventCard
               key={`${event.startYear}-${event.lane}-${event.title}`}
               {...event}
@@ -664,6 +674,67 @@ const styles = `
   width: 1px; height: 10px;
   background: var(--muted);
   opacity: 0.5;
+}
+
+/* Small screens: vertical timeline, most recent at the top, no horizontal scroll. */
+.timeline-page .hint-mobile { display: none; }
+
+@media (max-width: 767px) {
+  .timeline-page .hint-desktop { display: none; }
+  .timeline-page .hint-mobile { display: inline; }
+
+  .timeline-page .scroller { overflow-x: visible; padding: 0 1rem 1.5rem; }
+
+  .timeline-page .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    width: auto;
+    max-width: 480px;
+    padding: 1.5rem 2rem 0.5rem 0;
+  }
+
+  /* Vertical axis on the right of the cards: the present (accent) at the top,
+     the past (amber) at the bottom. align-self is reset because, on an
+     absolutely positioned box, a non-stretch value collapses its height. */
+  .timeline-page .timeline::before {
+    position: absolute;
+    align-self: stretch;
+    top: 14px; bottom: 0; right: 9px; left: auto;
+    width: 3px; height: auto;
+    background: linear-gradient(180deg, var(--accent), var(--accent) 92%, var(--amber));
+  }
+
+  /* Arrow pointing up, towards the most recent years. */
+  .timeline-page .timeline::after {
+    position: absolute;
+    align-self: auto;
+    justify-self: auto;
+    top: 0; right: 10.5px; left: auto;
+    border: 8px solid transparent;
+    border-top: 0;
+    border-bottom: 14px solid var(--accent);
+    transform: translateX(50%);
+  }
+
+  .timeline-page .stem,
+  .timeline-page .year { display: none; }
+
+  .timeline-page .card { position: relative; align-self: stretch; margin: 0; }
+
+  /* Dot on the axis, on the right of each card. */
+  .timeline-page .card::before {
+    content: "";
+    position: absolute;
+    top: 1rem;
+    right: calc(9.5px - 2rem);
+    transform: translateX(50%);
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 3px solid var(--background);
+    box-sizing: content-box;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

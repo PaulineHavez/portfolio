@@ -43,10 +43,12 @@ export default function GeneralSkills() {
 }
 
 const styles = `
-h1 {
+.generalContainer h1 {
   font-size: 24px;
   margin-bottom: 14px;
   font-weight: 500;
+  text-align: center;
+  padding: 0 1rem;
 }
 
 .radarChart {
