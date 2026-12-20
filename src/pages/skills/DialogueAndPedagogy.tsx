@@ -123,7 +123,7 @@ export default function DialogueAndPedagogy() {
       <p className="text-body leading-relaxed">
         <strong>Sa place dans mon profil</strong> : je considère cette
         compétence comme <strong>centrale</strong> dans mon métier de
-        développeur et dans mon futur profil d'expert en ingénierie. La
+        développeuse et dans mon futur profil d'experte en ingénierie. La
         technique seule ne suffit pas : un ingénieur qui ne sait pas expliquer
         ses choix aux profils métier, aux dirigeants ou à ses pairs perd une
         grande partie de son impact. À l'heure où les solutions techniques sont
@@ -138,7 +138,7 @@ export default function DialogueAndPedagogy() {
         quoi a-t-il besoin pour agir ? Une bonne explication n'est pas celle qui
         montre tout ce que l'on sait, mais celle qui donne à l'autre exactement
         ce dont il a besoin pour avancer en autonomie. Enfin, expliquer est
-        aussi un formidable outil d'auto-vérification : chaque question
+        aussi un formidable outil d'autovérification : chaque question
         déstabilisante d'un non-initié révèle une zone que l'on croyait
         maîtriser.
       </p>

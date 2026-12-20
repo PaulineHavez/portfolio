@@ -137,7 +137,7 @@ function NavBar() {
           aria-controls="navbar-dropdown"
           aria-expanded={isMobileMenuOpen}
         >
-          <span className="sr-only">Open main menu</span>
+          <span className="sr-only">Ouvrir le menu</span>
           <svg
             className="w-6 h-6"
             aria-hidden="true"

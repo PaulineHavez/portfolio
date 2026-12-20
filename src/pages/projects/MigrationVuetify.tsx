@@ -10,7 +10,7 @@ export default function MigrationVuetify() {
         Présentation du projet
       </h2>
       <p className="text-body leading-relaxed">
-        Cette réalisation, effectuée pendant mon alternance chez Fifteen ,
+        Cette réalisation, effectuée pendant mon alternance chez Fifteen,
         consistait à{" "}
         <strong>migrer des composants de Vuetify 2 vers Vuetify 3</strong>, dans
         le cadre plus large de la migration de l'application de Vue 2 vers Vue

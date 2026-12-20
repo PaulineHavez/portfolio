@@ -108,7 +108,7 @@ export default function LogicalReasoning() {
       <p className="text-body leading-relaxed">
         <strong>Sa place dans mon profil</strong> : c'est sans doute la
         compétence la plus <strong>fondamentale</strong> de mon profil de
-        développeur — celle qui sous-tend toutes les autres. Concevoir une
+        développeuse — celle qui sous-tend toutes les autres. Concevoir une
         solution, analyser un besoin, expliquer un concept technique : tout
         repose in fine sur la capacité à raisonner de manière logique. C'est pourquoi je la
         considère comme prioritaire, non pas à acquérir (elle est déjà

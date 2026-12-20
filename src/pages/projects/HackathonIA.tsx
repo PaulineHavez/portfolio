@@ -13,7 +13,7 @@ export default function HackathonIA() {
       <p className="text-body leading-relaxed">
         Ce troisième projet est un <strong>hackathon autour de l'IA</strong>{" "}
         impliquant des profils techniques et non techniques. Cette expérience a
-        eu lieu pendant mon alternance chez Fifteen . Le but était de
+        eu lieu pendant mon alternance chez Fifteen. Le but était de
         construire, en deux jours seulement, une application s'appuyant sur un
         outil utilisant l'intelligence artificielle et pouvant servir
         concrètement à l'entreprise.

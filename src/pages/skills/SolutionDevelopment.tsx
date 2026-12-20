@@ -18,7 +18,7 @@ export default function SolutionDevelopment() {
       </p>
       <p className="text-body leading-relaxed">
         - les <strong>patterns et pratiques du projet</strong> — par exemple,
-        respecter les conventions de nommage en vigueur (comme le <em>camelCase</em>
+        respecter les conventions de nommage en vigueur (comme le <em>camelCase</em>{" "}
         pour les constantes) afin de garantir la cohérence du code au sein de
         l'équipe ;
       </p>
@@ -123,7 +123,7 @@ export default function SolutionDevelopment() {
       </p>
       <p className="text-body leading-relaxed">
         <strong>Sa place dans mon profil</strong> : c'est le{" "}
-        <strong>cœur opérationnel</strong> de mon métier de développeur web — la
+        <strong>cœur opérationnel</strong> de mon métier de développeuse web — la
         compétence qui transforme l'analyse et la conception en produit réel.
         Sans elle, les autres compétences restent théoriques. Elle occupe donc
         une place de premier plan dans mon profil, et c'est celle sur laquelle
@@ -149,7 +149,7 @@ export default function SolutionDevelopment() {
       <p className="text-body leading-relaxed">
         Dans mon <strong>projet personnel et professionnel</strong>, mon
         objectif à moyen terme est de passer du niveau junior à un niveau de
-        développeur <strong>confirmé et autonome</strong> : être capable de
+        développeuse <strong>confirmée et autonome</strong> : être capable de
         développer et de maintenir des solutions de complexité croissante, avec
         une qualité de code constante et une efficacité accrue dans la
         résolution de bugs.

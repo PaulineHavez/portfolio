@@ -161,7 +161,7 @@ export default function MaintenanceEvolution() {
         <strong>sécurité</strong>, qui sont intimement liées (une dépendance non
         mise à jour est souvent une faille de sécurité en puissance). Cette
         vision globale des enjeux du cycle de vie d'une application est ce qui
-        me permettra de passer d'exécutant de migrations à concepteur de
+        me permettra de passer d'exécutante de migrations à conceptrice de
         stratégies de maintenance.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">

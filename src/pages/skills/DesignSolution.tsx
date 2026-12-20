@@ -108,7 +108,7 @@ export default function DesignSolution() {
       <p className="text-body leading-relaxed">
         <strong>Sa place dans mon profil</strong> : la conception est pour moi
         une compétence <strong>structurante</strong> dans mon métier de
-        développeur web et dans mon futur profil d'expert en ingénierie. Elle
+        développeuse web et dans mon futur profil d'experte en ingénierie. Elle
         marque la différence entre écrire du code et construire du logiciel :
         c'est elle qui détermine si un projet restera sain et évolutif dans deux
         ans, ou s'il deviendra une dette technique. C'est donc une compétence
@@ -145,7 +145,7 @@ export default function DesignSolution() {
         expérimentés — notamment à travers les revues de code et les discussions
         d'architecture de mon alternance —, et{" "}
         <strong>apprendre davantage de design patterns</strong> par
-        l'auto-formation : lecture d'ouvrages et d'articles de référence sur les
+        l'autoformation : lecture d'ouvrages et d'articles de référence sur les
         patterns, documentation et mise en pratique systématique de chaque
         pattern étudié dans un cas concret, car un pattern ne s'acquiert
         réellement qu'en l'implémentant.
