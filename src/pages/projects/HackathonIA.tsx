@@ -101,24 +101,6 @@ export default function HackathonIA() {
       <p className="text-body leading-relaxed">
         -{" "}
         <NavLink
-          to="/competences/capacite-remise-en-question"
-          className="text-primary underline hover:no-underline"
-        >
-          Capacité de remise en question
-        </NavLink>
-      </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
-          to="/competences/rigueur"
-          className="text-primary underline hover:no-underline"
-        >
-          Rigueur
-        </NavLink>
-      </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
           to="/competences/esprit-collaboratif"
           className="text-primary underline hover:no-underline"
         >
@@ -132,15 +114,6 @@ export default function HackathonIA() {
           className="text-primary underline hover:no-underline"
         >
           Sens du dialogue et de la pédagogie
-        </NavLink>
-      </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
-          to="/competences/raisonnement-logique"
-          className="text-primary underline hover:no-underline"
-        >
-          Raisonnement logique
         </NavLink>
       </p>
       <p className="text-body leading-relaxed">

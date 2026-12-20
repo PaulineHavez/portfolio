@@ -141,15 +141,6 @@ export default function EcoCityGuide() {
           Développement d'une solution
         </NavLink>
       </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
-          to="/competences/etude-d-une-documentation"
-          className="text-primary underline hover:no-underline"
-        >
-          Étude d'une documentation
-        </NavLink>
-      </p>
     </article>
   );
 }

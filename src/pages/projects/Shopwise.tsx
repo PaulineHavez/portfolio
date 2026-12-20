@@ -189,6 +189,15 @@ export default function Shopwise() {
           Raisonnement logique
         </NavLink>
       </p>
+      <p className="text-body leading-relaxed">
+        -{" "}
+        <NavLink
+          to="/competences/capacite-remise-en-question"
+          className="text-primary underline hover:no-underline"
+        >
+          Capacité de remise en question
+        </NavLink>
+      </p>
     </article>
   );
 }
