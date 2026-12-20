@@ -15,7 +15,7 @@ export default function DocumentationStudy() {
           comprendre et retrouver les informations dans la documentation d'une
           stack
         </strong>{" "}
-        — framework, librairie, langage ou outil. Cette compétence a plusieurs
+        — framework, bibliothèque, langage ou outil. Cette compétence a plusieurs
         visages, du plus classique au plus contemporain :
       </p>
       <p className="text-body leading-relaxed">
@@ -64,7 +64,7 @@ export default function DocumentationStudy() {
       </h3>
       <p className="text-body leading-relaxed">
         Durant mon alternance chez <strong>Fifteen</strong>, j'ai travaillé sur
-        la <strong>migration de Vuetify 2 vers Vuetify 3</strong>, la librairie
+        la <strong>migration de Vuetify 2 vers Vuetify 3</strong>, la bibliothèque
         de composants UI de l'application. Ce chantier reposait entièrement sur
         l'étude de la <strong>documentation de Vuetify</strong> : comprendre
         précisément <strong>quoi migrer</strong> (composants renommés, props
@@ -77,7 +77,7 @@ export default function DocumentationStudy() {
         <strong>Résultat et valeur ajoutée</strong> : j'ai{" "}
         <strong>migré plusieurs composants de l'application</strong> de manière
         fiable. J'ai ainsi apporté ma pierre à l'édifice du projet de migration
-        d'une librairie d'une application. Ce type de projet demande
+        de la bibliothèque de composants. Ce type de projet demande
         d'entretenir une motivation régulière car il s'étale généralement sur
         une longue période.
       </p>

@@ -12,7 +12,7 @@ export default function Shopwise() {
       <p className="text-body leading-relaxed">
         Shopwise est une étude de cas que j'ai réalisée dans le cadre de ma
         formation <strong>Expert en ingénierie logicielle</strong> au sein de
-        l'ISCOD. L'objectif de cette étude était de développer une application
+        l'Iscod. L'objectif de cette étude était de développer une application
         proposant aux commerçants et artisans d'une ville un service de gestion
         des clients, des stocks, des ventes et des rendez-vous, ainsi que la
         mise en place d'une politique de fidélisation.
@@ -105,7 +105,7 @@ export default function Shopwise() {
         <strong>Les acteurs et les interactions :</strong> ce projet a été mené
         en autonomie, mais les échanges avec des développeurs expérimentés de
         mon entourage ont joué un rôle déterminant dans les choix
-        d'architecture. Le correcteur de l'ISCOD est intervenu en fin de
+        d'architecture. Le correcteur de l'Iscod est intervenu en fin de
         parcours pour évaluer le livrable.
       </p>
       <p className="text-body leading-relaxed">

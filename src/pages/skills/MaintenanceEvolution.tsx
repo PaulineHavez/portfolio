@@ -14,7 +14,7 @@ export default function MaintenanceEvolution() {
         faire vivre une solution logicielle dans le temps : maintenir son bon
         fonctionnement, la faire évoluer avec son écosystème, et notamment{" "}
         <strong>mettre en place un processus de migration</strong> d'une
-        librairie, d'un framework ou de toute dépendance technique. Un logiciel
+        bibliothèque, d'un framework ou de toute dépendance technique. Un logiciel
         n'est jamais figé : ses dépendances publient de nouvelles versions,
         corrigent des failles de sécurité, abandonnent d'anciennes API. Savoir
         organiser ces <strong>migrations</strong> — c'est-à-dire définir un
@@ -22,7 +22,7 @@ export default function MaintenanceEvolution() {
         casser ni rien oublier — est au cœur de cette compétence.
       </p>
       <p className="text-body leading-relaxed">
-        Un <strong>processus de migration de librairie</strong> typique comprend
+        Un <strong>processus de migration de bibliothèque</strong> typique comprend
         : l'étude des changements entre versions (<em>breaking changes</em>),
         l'inventaire de ce qui est impacté dans le code, la migration méthodique
         élément par élément, et la vérification systématique que rien n'a été
@@ -56,7 +56,7 @@ export default function MaintenanceEvolution() {
       </h3>
       <p className="text-body leading-relaxed">
         Durant mon alternance chez <strong>Fifteen</strong>, j'ai participé à la
-        migration de la librairie de composants{" "}
+        migration de la bibliothèque de composants{" "}
         <strong>Vuetify 2 vers Vuetify 3</strong>. Face à l'ampleur des
         changements entre ces deux versions majeures, j'ai{" "}
         <strong>créé un protocole personnel de migration de composants</strong>{" "}
@@ -80,7 +80,7 @@ export default function MaintenanceEvolution() {
       <p className="text-body leading-relaxed">
         Toujours chez Fifteen, j'ai également{" "}
         <strong>validé des pull requests de montées de dépendances</strong> :
-        lorsqu'une librairie du projet était mise à jour, mon rôle était de
+        lorsqu'une bibliothèque du projet était mise à jour, mon rôle était de
         relire la pull request et de{" "}
         <strong>vérifier que la montée de dépendance n'avait rien cassé</strong>{" "}
         — en contrôlant les changements apportés par la nouvelle version et en

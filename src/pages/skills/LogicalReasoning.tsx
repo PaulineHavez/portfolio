@@ -110,7 +110,7 @@ export default function LogicalReasoning() {
         compétence la plus <strong>fondamentale</strong> de mon profil de
         développeuse — celle qui sous-tend toutes les autres. Concevoir une
         solution, analyser un besoin, expliquer un concept technique : tout
-        repose in fine sur la capacité à raisonner de manière logique. C'est pourquoi je la
+        repose <em>in fine</em> sur la capacité à raisonner de manière logique. C'est pourquoi je la
         considère comme prioritaire, non pas à acquérir (elle est déjà
         présente), mais à <strong>muscler continuellement</strong>.
       </p>

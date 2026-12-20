@@ -177,9 +177,9 @@ export default function CollaborativeSpirit() {
           to="/projets/eco-city-guide"
           className="text-primary underline hover:no-underline"
         >
-          Eco City Guide — Une carte collaborative des lieux éco-responsables
+          Eco City Guide — Une carte collaborative des lieux écoresponsables
         </NavLink>{" "}
-        : projet de groupe réalisé en équipe de 4 développeurs, de la définition du MVP au
+        : projet de groupe réalisé en équipe de quatre développeurs, de la définition du MVP au
         déploiement
       </p>
       <p className="text-body leading-relaxed">

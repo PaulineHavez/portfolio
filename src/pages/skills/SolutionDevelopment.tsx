@@ -18,7 +18,7 @@ export default function SolutionDevelopment() {
       </p>
       <p className="text-body leading-relaxed">
         - les <strong>patterns et pratiques du projet</strong> — par exemple,
-        respecter les conventions de nommage en vigueur (comme le <em>UPPER_SNAKE_CASE</em>{" "}
+        respecter les conventions de nommage en vigueur (comme l'<em>UPPER_SNAKE_CASE</em>{" "}
         pour les constantes) afin de garantir la cohérence du code au sein de
         l'équipe ;
       </p>
@@ -163,7 +163,7 @@ export default function SolutionDevelopment() {
         confrontent à du code de production réel avec ses contraintes et ses
         bugs, et par mes <strong>projets personnels</strong> — comme ma To-Do
         App en Vue — qui me permettent d'expérimenter librement de nouvelles
-        pratiques, de nouvelles librairies et de nouveaux patterns. À cela
+        pratiques, de nouvelles bibliothèques et de nouveaux patterns. À cela
         s'ajoute une autoformation continue sur les évolutions de mes stacks
         (documentation, articles, veille), afin que mon code reste toujours «
         actuel », conformément à ma propre définition de cette compétence.
@@ -177,7 +177,7 @@ export default function SolutionDevelopment() {
           to="/projets/eco-city-guide"
           className="text-primary underline hover:no-underline"
         >
-          Eco City Guide — Une carte collaborative des lieux éco-responsables
+          Eco City Guide — Une carte collaborative des lieux écoresponsables
         </NavLink>{" "}
         : développement du MVP en équipe, côté back-end et front-end
       </p>

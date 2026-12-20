@@ -4,7 +4,7 @@ export default function EcoCityGuide() {
   return (
     <article className="max-w-3xl mx-auto px-4 py-12 space-y-4">
       <h1 className="text-3xl font-bold text-heading">
-        Eco City Guide — Une carte collaborative des lieux éco-responsables
+        Eco City Guide — Une carte collaborative des lieux écoresponsables
       </h1>
       <h2 className="text-2xl font-semibold text-heading mt-8">
         Présentation du projet
@@ -13,7 +13,7 @@ export default function EcoCityGuide() {
         Eco City Guide est un projet que j'ai réalisé en groupe lors de ma
         première année de reconversion pour devenir développeuse. L'application
         avait pour but de créer un site proposant une carte permettant de
-        recenser les lieux, commerçants et sites éco-responsables d'une ville.
+        recenser les lieux, commerçants et sites écoresponsables d'une ville.
       </p>
       <p className="text-body leading-relaxed">
         Au sein d'une équipe de quatre personnes, nous avons mené ce projet de
@@ -29,7 +29,7 @@ export default function EcoCityGuide() {
       <p className="text-body leading-relaxed">
         Ce projet était le fil conducteur de ma formation, à l'issue de laquelle
         je devais passer le titre{" "}
-        <strong>Concepteur Développeur d'Applications</strong>. L'objectif était
+        <strong>Concepteur développeur d'applications</strong>. L'objectif était
         de réaliser une application complète avec un back-end et un front-end en{" "}
         <strong>JavaScript</strong>, de mettre en place des tests des
         fonctionnalités et de déployer l'application sur un serveur{" "}
@@ -82,7 +82,7 @@ export default function EcoCityGuide() {
       <p className="text-body leading-relaxed">
         Dans la continuité immédiate du projet, j'ai construit mon exposé de
         soutenance en me basant sur cette réalisation et j'ai{" "}
-        <strong>réussi le titre Concepteur Développeur d'Applications</strong>.
+        <strong>réussi le titre Concepteur développeur d'applications</strong>.
         Ce projet a donc pleinement rempli son rôle de fil conducteur de la
         formation.
       </p>

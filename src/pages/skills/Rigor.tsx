@@ -11,18 +11,18 @@ export default function Rigor() {
         <strong>
           {" "}
           Être rigoureuse, c'est être précise, minutieuse et méthodique dans les
-          process que l'on met en œuvre
+          processus que l'on met en œuvre
         </strong>
         . Dans le développement informatique, cette compétence se manifeste à
         chaque étape du travail : le code nécessite d'analyser la situation avec
         rigueur, d'identifier les pistes potentielles, puis de mettre en place
         une solution optimale sans coquille ni erreur. Cela passe aussi par des
         détails qui n'en sont pas : ne pas laisser traîner de <code> console.log</code> dans
-        le code livré, soigner ses commentaires, penser aux cas de tests. La
+        le code livré, soigner ses commentaires, penser aux cas de test. La
         rigueur s'exerce également lors des revues de code : relire le
         code d'un collègue demande beaucoup d'attention, car il faut comprendre
         un problème et une solution que l'on n'a pas travaillés en amont. Enfin,
-        elle est indispensable dans la création de process et de documentation
+        elle est indispensable dans la création de processus et de documentation
         destinés à être partagés avec les autres membres de l'équipe : un document
         imprécis fait perdre du temps à tous ceux qui s'y réfèrent.
       </p>
@@ -97,7 +97,7 @@ export default function Rigor() {
         <strong>partiellement cette compétence</strong> : je suis
         rigoureuse, mais j'ai encore des réflexes à consolider qui affineront
         progressivement ma rigueur d'un point de vue développement — penser
-        systématiquement à tous les cas de tests, ne jamais laisser de
+        systématiquement à tous les cas de test, ne jamais laisser de
         <code> console.log</code>, écrire des commentaires précis.
       </p>
       <p className="text-body leading-relaxed">
@@ -122,7 +122,7 @@ export default function Rigor() {
       <p className="text-body leading-relaxed">
         <strong>Mon conseil.</strong> Pour la développer, il faut développer,
         tout simplement : c'est en pratiquant que l'on identifie les patterns
-        réguliers — les commentaires à préciser, les <code> console.log</code> à retirer, les cas de tests à penser — qui reviennent
+        réguliers — les commentaires à préciser, les <code> console.log</code> à retirer, les cas de test à penser — qui reviennent
         systématiquement. C'est cette répétition qui permet d'acquérir des
         réflexes naturels pour appliquer les bonnes pratiques sans y penser.
       </p>

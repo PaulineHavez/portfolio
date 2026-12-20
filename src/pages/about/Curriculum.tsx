@@ -128,7 +128,7 @@ const EVENTS: TimelineEvent[] = [
     description: "Boulinier Paris",
     label: "2019-2022",
     details: [
-      "Boulinier est une librairie de livres, CD, DVD et vinyles d'occasion.",
+      "Boulinier est une librairie qui vend des livres, CD, DVD et vinyles d'occasion.",
       "Achat et vente de livres, CD, DVD et vinyles d'occasion.",
       "Gestion des comptes et des stocks, ouverture et fermeture, tenue du magasin et de la caisse.",
       "Accueil de la clientèle et conseils.",

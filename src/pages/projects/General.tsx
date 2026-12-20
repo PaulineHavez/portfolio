@@ -21,7 +21,7 @@ const PROJECT_SUMMARIES: ProjectSummary[] = [
     title: "Eco City Guide",
     context: "Projet de groupe — Wild Code School",
     summary:
-      "Carte collaborative recensant les lieux, commerçants et sites éco-responsables d'une ville, réalisée en équipe de quatre développeurs, de la définition du MVP au déploiement.",
+      "Carte collaborative recensant les lieux, commerçants et sites écoresponsables d'une ville, réalisée en équipe de quatre développeurs, de la définition du MVP au déploiement.",
     technologies: ["JavaScript", "Tests", "VPS"],
     path: "/projets/eco-city-guide",
   },

@@ -19,7 +19,7 @@ export default function DesignSolution() {
         s'intègre. Elle doit également être{" "}
         <strong>pérenne ou modulable</strong> lorsque le besoin l'exige.
         Concevoir, ce n'est donc pas seulement « faire fonctionner » : c'est
-        faire des choix — d'architecture, de librairies, de découpage du code —
+        faire des choix — d'architecture, de bibliothèques, de découpage du code —
         qui rendront la solution compréhensible, maintenable et évolutive dans
         le temps.
       </p>
@@ -61,7 +61,7 @@ export default function DesignSolution() {
         l'ensemble des choix de conception :
       </p>
       <p className="text-body leading-relaxed">
-        - le <strong>choix des librairies</strong> adaptées au besoin et à
+        - le <strong>choix des bibliothèques</strong> adaptées au besoin et à
         l'écosystème technique du projet ;
       </p>
       <p className="text-body leading-relaxed">
@@ -86,7 +86,7 @@ export default function DesignSolution() {
         que son évolution ne nécessite pas de tout réécrire. Ma valeur ajoutée a
         été de ne pas me contenter d'une solution « qui marche » : j'ai pensé la
         solution comme un composant durable du projet, en assumant l'ensemble
-        des choix techniques — librairies, helpers, middlewares — et en les
+        des choix techniques — bibliothèques, helpers, middlewares — et en les
         organisant pour servir la lisibilité et la maintenabilité.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
@@ -134,7 +134,7 @@ export default function DesignSolution() {
         Dans mon <strong>projet personnel et professionnel</strong>, je vise à
         moyen terme un niveau de conception me permettant de proposer, en
         autonomie et avec assurance, des architectures adaptées à des projets de
-        complexité croissante — en sachant justifier chaque choix (librairie,
+        complexité croissante — en sachant justifier chaque choix (bibliothèque,
         pattern, découpage) au regard du contexte du projet.
       </p>
       <p className="text-body leading-relaxed">
@@ -159,7 +159,7 @@ export default function DesignSolution() {
           to="/projets/eco-city-guide"
           className="text-primary underline hover:no-underline"
         >
-          Eco City Guide — Une carte collaborative des lieux éco-responsables
+          Eco City Guide — Une carte collaborative des lieux écoresponsables
         </NavLink>{" "}
         : choix des stacks techniques et conception du MVP en équipe
       </p>
