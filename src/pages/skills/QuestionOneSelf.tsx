@@ -64,33 +64,33 @@ export default function QuestionOneSelf() {
         en question.
       </p>
       <p className="text-body leading-relaxed">
-        <strong> Un exemple concret </strong>: je devais{" "}
-        <strong>
-          récupérer l'ensemble des langues disponibles pour une page depuis le
-          CMS Strapi
-        </strong>
-        . La solution que j'avais mise en place demandait au client de réaliser
-        un appel API par langue possible et ce pour chaque page. Ma solution
-        était fonctionnelle — les tests passaient, le besoin était couvert —
-        mais lors de la revue de code de ma pull request, le développeur a pointé un
-        problème que je n'avais pas anticipé : cette approche pouvait causer de
-        sérieux problèmes de performance, en particulier pour les pages
-        affichant des articles de blog traduits en de nombreuses langues, où le
-        nombre d'appels exploserait.
+        <strong>Un exemple concret</strong> : chez Fifteen, je devais mettre en
+        place un <strong>sitemap dynamique</strong> pour l'application Customer,
+        développée avec Nuxt et Strapi. Après avoir étudié la documentation, mon
+        premier réflexe a été de viser une solution entièrement automatique, qui
+        recenserait toutes les pages du site sans qu'il soit nécessaire d'y
+        revenir. En échangeant avec mon équipe avant de développer, j'ai compris
+        que cette approche ne tenait pas : toutes les pages ne doivent pas
+        figurer dans un sitemap, comme les pages de profil ou celles auxquelles
+        on n'accède qu'en se connectant. Il fallait aussi préserver les
+        performances du site.
       </p>
       <p className="text-body leading-relaxed">
         J'ai alors dû remettre en question mon analyse du problème,{" "}
         <strong>
-          accepter que ma solution n'était pas viable en l'état, et rebondir
+          accepter que la solution idéale que j'imaginais n'était pas adaptée,
+          et rebondir
         </strong>
-        . En m'appuyant sur les conseils donnés par le développeur, j'ai mis en
-        œuvre une nouvelle solution réduisant drastiquement le nombre d'appels
-        nécessaires. Le résultat : une fonctionnalité livrée sans risque de
-        dégradation des performances pour l'utilisateur final. Ma valeur ajoutée
-        dans cette situation n'a pas été d'avoir la bonne solution du premier
-        coup, mais <strong>d'avoir su écouter la critique</strong>, comprendre
-        le fond du problème (la scalabilité, et pas seulement la fonctionnalité)
-        et livrer rapidement une version corrigée et robuste.
+        . En m'appuyant sur les échanges avec l'équipe, j'ai conçu une solution
+        qui définit précisément les pages à inclure dans le sitemap, tout en
+        restant facile à maintenir lorsque de nouvelles pages sont ajoutées. Le
+        résultat : une revue de code rapide, une solution jugée très bien
+        conçue, et un sitemap aujourd'hui en production. Ma valeur ajoutée dans
+        cette situation n'a pas été d'avoir la bonne solution du premier coup,
+        mais <strong>d'avoir su écouter les avis de l'équipe</strong> et
+        comprendre le fond du problème : il n'existe pas toujours de solution
+        idéale, et le compromis entre automatisation, performance et
+        maintenabilité fait partie du métier.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
         Mon autocritique
@@ -140,19 +140,10 @@ export default function QuestionOneSelf() {
           to="/projets/sitemap-nuxt-strapi"
           className="text-primary underline hover:no-underline"
         >
-          Gestion multilingue des pages avec le CMS Strapi — refonte de la
-          récupération des langues à la suite d'une revue de code
-        </NavLink>
-      </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
-          to="/projets/hackathon-ia"
-          className="text-primary underline hover:no-underline"
-        >
-          Hackathon IA — remise en question du rôle à tenir face à une équipe
-          mixte technique et non technique
-        </NavLink>
+          Mise en place d'un sitemap dynamique — Nuxt & Strapi
+        </NavLink>{" "}
+        : remise en question d'une solution entièrement automatique à la suite
+        des échanges avec l'équipe
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -160,9 +151,10 @@ export default function QuestionOneSelf() {
           to="/projets/shopwise"
           className="text-primary underline hover:no-underline"
         >
-          Shopwise — remise en question de l'architecture microservices
-          initiale au profit d'une solution plus adaptée
-        </NavLink>
+          Shopwise — Une application de gestion pour commerçants et artisans
+        </NavLink>{" "}
+        : remise en question de l'architecture microservices initiale au profit
+        d'une solution plus adaptée
       </p>
     </article>
   );

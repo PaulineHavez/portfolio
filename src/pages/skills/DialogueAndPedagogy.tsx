@@ -189,9 +189,11 @@ export default function DialogueAndPedagogy() {
           to="/projets/hackathon-ia"
           className="text-primary underline hover:no-underline"
         >
-          Hackathon IA — formation express de profils non techniques à
-          l'environnement de développement et à l'usage de l'IA pour coder
-        </NavLink>
+          Hackathon IA — Construire un outil de documentation intelligent en
+          deux jours
+        </NavLink>{" "}
+        : formation express de profils non techniques à l'environnement de
+        développement et à l'usage de l'IA pour coder
       </p>
     </article>
   );

@@ -159,9 +159,9 @@ export default function DesignSolution() {
           to="/projets/eco-city-guide"
           className="text-primary underline hover:no-underline"
         >
-          Eco City Guide — choix des stacks techniques et conception du MVP en
-          équipe
-        </NavLink>
+          Eco City Guide — Une carte collaborative des lieux éco-responsables
+        </NavLink>{" "}
+        : choix des stacks techniques et conception du MVP en équipe
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -169,8 +169,10 @@ export default function DesignSolution() {
           to="/projets/hackathon-ia"
           className="text-primary underline hover:no-underline"
         >
-          Hackathon IA — conception d'un agent conversationnel en deux jours
-        </NavLink>
+          Hackathon IA — Construire un outil de documentation intelligent en
+          deux jours
+        </NavLink>{" "}
+        : conception d'un agent conversationnel en deux jours
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -178,9 +180,9 @@ export default function DesignSolution() {
           to="/projets/migration-vuetify"
           className="text-primary underline hover:no-underline"
         >
-          Migration Vuetify 2 → 3 — conception d'une stratégie de migration en
-          deux temps
-        </NavLink>
+          Migration de composants Vuetify 2 vers Vuetify 3
+        </NavLink>{" "}
+        : conception d'un protocole de migration
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -188,9 +190,10 @@ export default function DesignSolution() {
           to="/projets/shopwise"
           className="text-primary underline hover:no-underline"
         >
-          Shopwise — conception du schéma de base de données et de
-          l'architecture back-end / front-end
-        </NavLink>
+          Shopwise — Une application de gestion pour commerçants et artisans
+        </NavLink>{" "}
+        : conception du schéma de base de données et de l'architecture back-end
+        / front-end
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -198,9 +201,9 @@ export default function DesignSolution() {
           to="/projets/sitemap-nuxt-strapi"
           className="text-primary underline hover:no-underline"
         >
-          Sitemap dynamique Nuxt & Strapi — conception de A à Z de la génération
-          de sitemap chez Fifteen
-        </NavLink>
+          Mise en place d'un sitemap dynamique — Nuxt & Strapi
+        </NavLink>{" "}
+        : conception de A à Z de la génération de sitemap chez Fifteen
       </p>
     </article>
   );

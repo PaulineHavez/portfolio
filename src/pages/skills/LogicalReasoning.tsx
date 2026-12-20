@@ -160,22 +160,12 @@ export default function LogicalReasoning() {
       <p className="text-body leading-relaxed">
         -{" "}
         <NavLink
-          to="/projets/hackathon-ia"
-          className="text-primary underline hover:no-underline"
-        >
-          Hackathon IA — raisonnement pour concevoir un agent conversationnel
-          pertinent en deux jours
-        </NavLink>
-      </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
           to="/projets/migration-vuetify"
           className="text-primary underline hover:no-underline"
         >
-          Migration Vuetify 2 → 3 — compréhension de la réactivité de Vue par
-          déduction et expérimentation
-        </NavLink>
+          Migration de composants Vuetify 2 vers Vuetify 3
+        </NavLink>{" "}
+        : compréhension de la réactivité de Vue par déduction et expérimentation
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -183,9 +173,10 @@ export default function LogicalReasoning() {
           to="/projets/shopwise"
           className="text-primary underline hover:no-underline"
         >
-          Shopwise — raisonnement sur le modèle de données au fil de
-          l'affinement du domaine métier
-        </NavLink>
+          Shopwise — Une application de gestion pour commerçants et artisans
+        </NavLink>{" "}
+        : raisonnement sur le modèle de données au fil de l'affinement du
+        domaine métier
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -193,9 +184,9 @@ export default function LogicalReasoning() {
           to="/projets/sitemap-nuxt-strapi"
           className="text-primary underline hover:no-underline"
         >
-          Sitemap dynamique Nuxt & Strapi — arbitrage logique entre
-          automatisation, performance et maintenabilité
-        </NavLink>
+          Mise en place d'un sitemap dynamique — Nuxt & Strapi
+        </NavLink>{" "}
+        : arbitrage logique entre automatisation, performance et maintenabilité
       </p>
     </article>
   );

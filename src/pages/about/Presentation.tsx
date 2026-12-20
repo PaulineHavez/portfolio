@@ -118,9 +118,8 @@ export default function Presentation() {
         personnels. En effet, j'aime comprendre le monde qui m'entoure par le
         biais de l'étude de la philosophie et de la sociologie. L'univers du
         développement informatique m'offre une nouvelle grille de lecture du
-        monde et me fournit de nouveaux outils : capacité d'abstraction,
-        conception de solution, étude d'un problème, conception et mise en place
-        d'une solution.
+        monde et me fournit de nouveaux outils : capacité d'abstraction, étude
+        d'un problème, conception et mise en place d'une solution.
       </p>
       <p className="text-body leading-relaxed">
         Ces clés et ces outils ne peuvent que s'avérer fort utiles lorsque l'on

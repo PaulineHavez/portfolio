@@ -18,7 +18,7 @@ export default function SolutionDevelopment() {
       </p>
       <p className="text-body leading-relaxed">
         - les <strong>patterns et pratiques du projet</strong> — par exemple,
-        respecter les conventions de nommage en vigueur (comme le <em>camelCase</em>{" "}
+        respecter les conventions de nommage en vigueur (comme le <em>UPPER_SNAKE_CASE</em>{" "}
         pour les constantes) afin de garantir la cohérence du code au sein de
         l'équipe ;
       </p>
@@ -177,9 +177,9 @@ export default function SolutionDevelopment() {
           to="/projets/eco-city-guide"
           className="text-primary underline hover:no-underline"
         >
-          Eco City Guide — développement du MVP en équipe, côté back-end et
-          front-end
-        </NavLink>
+          Eco City Guide — Une carte collaborative des lieux éco-responsables
+        </NavLink>{" "}
+        : développement du MVP en équipe, côté back-end et front-end
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -187,9 +187,10 @@ export default function SolutionDevelopment() {
           to="/projets/hackathon-ia"
           className="text-primary underline hover:no-underline"
         >
-          Hackathon IA — développement de l'application en deux jours, notamment
-          côté back-end
-        </NavLink>
+          Hackathon IA — Construire un outil de documentation intelligent en
+          deux jours
+        </NavLink>{" "}
+        : développement de l'application en deux jours
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -197,9 +198,9 @@ export default function SolutionDevelopment() {
           to="/projets/migration-vuetify"
           className="text-primary underline hover:no-underline"
         >
-          Migration Vuetify 2 → 3 — migration des composants par groupe au sein
-          de l'équipe
-        </NavLink>
+          Migration de composants Vuetify 2 vers Vuetify 3
+        </NavLink>{" "}
+        : migration des composants par groupe au sein de l'équipe
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -207,9 +208,10 @@ export default function SolutionDevelopment() {
           to="/projets/shopwise"
           className="text-primary underline hover:no-underline"
         >
-          Shopwise — développement des user stories en respectant les
-          contraintes techniques imposées
-        </NavLink>
+          Shopwise — Une application de gestion pour commerçants et artisans
+        </NavLink>{" "}
+        : développement des user stories en respectant les contraintes
+        techniques imposées
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -217,9 +219,9 @@ export default function SolutionDevelopment() {
           to="/projets/sitemap-nuxt-strapi"
           className="text-primary underline hover:no-underline"
         >
-          Sitemap dynamique Nuxt & Strapi — développement de la solution retenue
-          puis soumission en revue de code
-        </NavLink>
+          Mise en place d'un sitemap dynamique — Nuxt & Strapi
+        </NavLink>{" "}
+        : développement de la solution retenue puis soumission en revue de code
       </p>
     </article>
   );

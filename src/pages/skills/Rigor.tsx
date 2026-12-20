@@ -153,22 +153,13 @@ export default function Rigor() {
       <p className="text-body leading-relaxed">
         -{" "}
         <NavLink
-          to="/projets/hackathon-ia"
-          className="text-primary underline hover:no-underline"
-        >
-          Hackathon IA — rigueur nécessaire pour livrer un produit démontrable
-          en seulement deux jours
-        </NavLink>
-      </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
           to="/projets/migration-vuetify"
           className="text-primary underline hover:no-underline"
         >
-          Migration Vuetify 2 → 3 — protocole rigoureux pour ne rien oublier
-          lors de la migration des composants
-        </NavLink>
+          Migration de composants Vuetify 2 vers Vuetify 3
+        </NavLink>{" "}
+        : protocole rigoureux pour ne rien oublier lors de la migration des
+        composants
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -176,9 +167,10 @@ export default function Rigor() {
           to="/projets/sitemap-nuxt-strapi"
           className="text-primary underline hover:no-underline"
         >
-          Sitemap dynamique Nuxt & Strapi — respect des conventions et usage
-          rigoureux des helpers, middlewares et plugins
-        </NavLink>
+          Mise en place d'un sitemap dynamique — Nuxt & Strapi
+        </NavLink>{" "}
+        : respect des conventions et usage rigoureux des helpers, middlewares et
+        plugins
       </p>
     </article>
   );

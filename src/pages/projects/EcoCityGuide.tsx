@@ -20,7 +20,7 @@ export default function EcoCityGuide() {
         bout en bout : définition des fonctionnalités attendues pour le MVP (
         <em>Minimum Viable Product</em>), choix des stacks techniques,
         développement, tests et déploiement. Ce travail a été réalisé en équipe,
-        parfois en pair coding, parfois en mettant en commun nos
+        parfois en pair programming, parfois en mettant en commun nos
         travaux respectifs.
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
@@ -57,7 +57,7 @@ export default function EcoCityGuide() {
       <p className="text-body leading-relaxed">
         <strong>Les acteurs et les interactions :</strong> l'équipe était
         composée de quatre développeurs en formation. Les interactions étaient
-        constantes : sessions de pair coding, mises en commun
+        constantes : sessions de pair programming, mises en commun
         régulières du travail de chacun, et revues de code mutuelles. Nous avons
         notamment suivi la méthodologie Scrum avec des dailys, et créé des user
         stories ainsi que les tickets associés dans Jira.

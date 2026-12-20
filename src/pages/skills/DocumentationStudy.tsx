@@ -185,32 +185,13 @@ export default function DocumentationStudy() {
       <p className="text-body leading-relaxed">
         -{" "}
         <NavLink
-          to="/projets/eco-city-guide"
-          className="text-primary underline hover:no-underline"
-        >
-          Eco City Guide — étude de la documentation JavaScript nécessaire au
-          développement du MVP en équipe
-        </NavLink>
-      </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
           to="/projets/migration-vuetify"
           className="text-primary underline hover:no-underline"
         >
-          Migration Vuetify 2 → 3 — étude de la documentation Vuetify comme
-          feuille de route de la migration
-        </NavLink>
-      </p>
-      <p className="text-body leading-relaxed">
-        -{" "}
-        <NavLink
-          to="/projets/shopwise"
-          className="text-primary underline hover:no-underline"
-        >
-          Shopwise — étude de la documentation Angular et Spring pour cadrer les
-          choix techniques du projet
-        </NavLink>
+          Migration de composants Vuetify 2 vers Vuetify 3
+        </NavLink>{" "}
+        : étude de la documentation Vuetify comme feuille de route de la
+        migration
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -218,9 +199,10 @@ export default function DocumentationStudy() {
           to="/projets/sitemap-nuxt-strapi"
           className="text-primary underline hover:no-underline"
         >
-          Sitemap dynamique Nuxt & Strapi — étude de la documentation Strapi,
-          Nuxt et des articles Google sur le SEO
-        </NavLink>
+          Mise en place d'un sitemap dynamique — Nuxt & Strapi
+        </NavLink>{" "}
+        : étude de la documentation Strapi, Nuxt et des articles Google sur le
+        SEO
       </p>
     </article>
   );

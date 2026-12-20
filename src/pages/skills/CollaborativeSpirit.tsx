@@ -25,7 +25,7 @@ export default function CollaborativeSpirit() {
           travaillons fondamentalement ensemble
         </strong>{" "}
         : les travaux des uns sont systématiquement revus par les autres via les
-        revues de code des pull requests, et nous pratiquons parfois le pair coding.
+        revues de code des pull requests, et nous pratiquons parfois le pair programming.
         Discuter des problèmes rencontrés et des solutions possibles fait partie
         intégrante du quotidien. Cette compétence est d'ailleurs étroitement
         liée à la <strong>capacité de remise en question</strong> : collaborer
@@ -72,7 +72,7 @@ export default function CollaborativeSpirit() {
         Tout au long du projet, l'esprit collaboratif a été mis en œuvre
         concrètement : nous avons travaillé parfois en{" "}
         <strong>
-          pair coding, parfois en développant chacun de notre côté avant de
+          pair programming, parfois en développant chacun de notre côté avant de
           mettre en commun notre travail
         </strong>
         , ce qui exigeait de se coordonner, de discuter des choix techniques et
@@ -104,7 +104,14 @@ export default function CollaborativeSpirit() {
         : je soumets mon travail aux revues de code de mes collègues, je participe aux
         échanges sur les solutions techniques et je m'appuie sur les retours de
         l'équipe pour améliorer mes contributions — comme le montre par exemple
-        ma réalisation sur la gestion multilingue avec Strapi.
+        ma réalisation sur la{" "}
+        <NavLink
+          to="/projets/sitemap-nuxt-strapi"
+          className="text-primary underline hover:no-underline"
+        >
+          mise en place d'un sitemap dynamique avec Nuxt et Strapi
+        </NavLink>
+        .
       </p>
       <h2 className="text-2xl font-semibold text-heading mt-8">
         Mon autocritique
@@ -122,7 +129,7 @@ export default function CollaborativeSpirit() {
         <strong>Place dans mon profil.</strong> Cette compétence occupe une
         <strong> place prioritaire</strong> dans mon métier de développeuse : le
         développement informatique en entreprise est par nature un travail
-        collectif, rythmé par les revues de code, le pair coding et les échanges
+        collectif, rythmé par les revues de code, le pair programming et les échanges
         techniques. Un développeur qui ne collabore pas prive son équipe — et se
         prive lui-même — de la richesse des regards croisés.
       </p>
@@ -170,9 +177,10 @@ export default function CollaborativeSpirit() {
           to="/projets/eco-city-guide"
           className="text-primary underline hover:no-underline"
         >
-          Eco City Guide — projet de groupe réalisé en équipe de 4, de la
-          définition du MVP au déploiement
-        </NavLink>
+          Eco City Guide — Une carte collaborative des lieux éco-responsables
+        </NavLink>{" "}
+        : projet de groupe réalisé en équipe de 4 développeurs, de la définition du MVP au
+        déploiement
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -180,9 +188,11 @@ export default function CollaborativeSpirit() {
           to="/projets/hackathon-ia"
           className="text-primary underline hover:no-underline"
         >
-          Hackathon IA — équipe mixte de profils techniques et non techniques,
-          codage et démonstration collectifs
-        </NavLink>
+          Hackathon IA — Construire un outil de documentation intelligent en
+          deux jours
+        </NavLink>{" "}
+        : équipe mixte de profils techniques et non techniques, codage et
+        démonstration collectifs
       </p>
     </article>
   );

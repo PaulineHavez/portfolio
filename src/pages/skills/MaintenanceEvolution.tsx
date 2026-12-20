@@ -173,9 +173,10 @@ export default function MaintenanceEvolution() {
           to="/projets/migration-vuetify"
           className="text-primary underline hover:no-underline"
         >
-          Migration Vuetify 2 → 3 — protocole de migration et validation de pull requests
-          de montées de dépendances
-        </NavLink>
+          Migration de composants Vuetify 2 vers Vuetify 3
+        </NavLink>{" "}
+        : protocole de migration et validation de pull requests de montées de
+        dépendances
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -183,9 +184,9 @@ export default function MaintenanceEvolution() {
           to="/projets/sitemap-nuxt-strapi"
           className="text-primary underline hover:no-underline"
         >
-          Sitemap dynamique Nuxt & Strapi — solution pensée pour rester
-          maintenable à l'ajout de nouvelles pages
-        </NavLink>
+          Mise en place d'un sitemap dynamique — Nuxt & Strapi
+        </NavLink>{" "}
+        : solution pensée pour rester maintenable à l'ajout de nouvelles pages
       </p>
     </article>
   );

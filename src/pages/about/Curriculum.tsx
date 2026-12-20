@@ -89,12 +89,12 @@ const EVENTS: TimelineEvent[] = [
   {
     startYear: 2018,
     lane: 3,
-    title: "Master 1 Droit de la propriété intellectuelle et du numérique",
+    title: "Master 1 Droit de la propriété intellectuelle et droit du numérique",
     description: "Université Paris-Saclay",
     label: "2018-2019",
     details: [
       "Étude, entre autres, du droit d'auteur, du droit des brevets et du droit des contrats.",
-      "Lauréate avec l'équipe STUXNET du Prix Spécial du Jury du concours de plaidoirie en droit du numérique Digital Law Moot Court Competition 2019.",
+      "Lauréate avec l'équipe STUXNET du prix spécial du jury du concours de plaidoirie en droit du numérique Digital Law Moot Court Competition 2019.",
     ],
     links: [
       {
@@ -157,11 +157,11 @@ const EVENTS: TimelineEvent[] = [
   {
     startYear: 2023,
     lane: 2,
-    title: "Développeur concepteur d'applications",
+    title: "Concepteur développeur d'applications",
     description: "Wild Code School",
     label: "2023-2024",
     details: [
-      "Diplôme RNCP37873 Concepteur développeur d'applications (niveau 6), soutenance passée en septembre 2024.",
+      "Titre RNCP37873 Concepteur développeur d'applications (niveau 6), soutenance passée en septembre 2024.",
       "Étude des technologies back-end et front-end, conception de bases de données.",
     ],
     links: [

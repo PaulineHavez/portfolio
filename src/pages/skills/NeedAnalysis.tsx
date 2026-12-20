@@ -39,9 +39,9 @@ export default function NeedAnalysis() {
           to="/projets/eco-city-guide"
           className="text-primary underline hover:no-underline"
         >
-          Eco City Guide — définition collective du MVP à partir des besoins
-          identifiés
-        </NavLink>
+          Eco City Guide — Une carte collaborative des lieux éco-responsables
+        </NavLink>{" "}
+        : définition collective du MVP à partir des besoins identifiés
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -49,9 +49,11 @@ export default function NeedAnalysis() {
           to="/projets/hackathon-ia"
           className="text-primary underline hover:no-underline"
         >
-          Hackathon IA — analyse des besoins en documentation des différentes
-          équipes de l'entreprise
-        </NavLink>
+          Hackathon IA — Construire un outil de documentation intelligent en
+          deux jours
+        </NavLink>{" "}
+        : analyse des besoins en documentation des différentes équipes de
+        l'entreprise
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -59,9 +61,9 @@ export default function NeedAnalysis() {
           to="/projets/migration-vuetify"
           className="text-primary underline hover:no-underline"
         >
-          Migration Vuetify 2 → 3 — analyse des besoins techniques d'une
-          migration sans casser l'existant
-        </NavLink>
+          Migration de composants Vuetify 2 vers Vuetify 3
+        </NavLink>{" "}
+        : analyse des besoins techniques d'une migration sans casser l'existant
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -69,8 +71,9 @@ export default function NeedAnalysis() {
           to="/projets/shopwise"
           className="text-primary underline hover:no-underline"
         >
-          Shopwise — étude de cas Shopwise
-        </NavLink>
+          Shopwise — Une application de gestion pour commerçants et artisans
+        </NavLink>{" "}
+        : traduction des besoins métier en exigences techniques
       </p>
       <p className="text-body leading-relaxed">
         -{" "}
@@ -78,9 +81,9 @@ export default function NeedAnalysis() {
           to="/projets/sitemap-nuxt-strapi"
           className="text-primary underline hover:no-underline"
         >
-          Sitemap dynamique Nuxt & Strapi — analyse du besoin de référencement
-          et des contraintes de performance
-        </NavLink>
+          Mise en place d'un sitemap dynamique — Nuxt & Strapi
+        </NavLink>{" "}
+        : analyse du besoin de référencement et des contraintes de performance
       </p>
     </article>
   );
